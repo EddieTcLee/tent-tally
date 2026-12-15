@@ -13614,6 +13614,24 @@
      "unit": "帳"
     },
     {
+     "id": "7986",
+     "name": "C區(雨棚水泥)",
+     "surface": "雨棚水泥",
+     "surfaceType": "concrete",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "3.6M*3.6M*2.8H(高)",
+     "dims": [
+      {
+       "w": 3.6,
+       "l": 3.6,
+       "h": 2.8
+      }
+     ],
+     "count": 9,
+     "unit": "帳"
+    },
+    {
      "id": "7989",
      "name": "F區(雨棚水泥)",
      "surface": "雨棚水泥",
@@ -13665,24 +13683,6 @@
       }
      ],
      "count": 7,
-     "unit": "帳"
-    },
-    {
-     "id": "7986",
-     "name": "C區(雨棚水泥)",
-     "surface": "雨棚水泥",
-     "surfaceType": "concrete",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "3.6M*3.6M*2.8H(高)",
-     "dims": [
-      {
-       "w": 3.6,
-       "l": 3.6,
-       "h": 2.8
-      }
-     ],
-     "count": 9,
      "unit": "帳"
     },
     {
