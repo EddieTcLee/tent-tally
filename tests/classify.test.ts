@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { classifyKind, zoneDims } from '../crawler/classify';
+import { classifyKind, naturalCompare, zoneDims } from '../crawler/classify';
 
 // Zone rows as published: name, surface, size, unit.
 describe('classifyKind', () => {
@@ -43,5 +43,17 @@ describe('zoneDims', () => {
     expect(zoneDims('5M*9M/帳')).toEqual([{ w: 5, l: 9 }]);
     expect(zoneDims('4M*6M(每營位)')).toEqual([{ w: 4, l: 6 }]);
     expect(zoneDims('3M*4M+4.5M*4.9M')).toEqual([{ w: 3, l: 4 }, { w: 4.5, l: 4.9 }]);
+  });
+});
+
+describe('naturalCompare', () => {
+  it('orders zone names the way a person would list them', () => {
+    const names = ['C區', 'A區(雨棚水泥)', 'B10', 'B2', 'D區(雨棚水泥)', 'A區'];
+    expect([...names].sort(naturalCompare)).toEqual(['A區', 'A區(雨棚水泥)', 'B2', 'B10', 'C區', 'D區(雨棚水泥)']);
+  });
+
+  it('is a consistent ordering', () => {
+    expect(naturalCompare('A區', 'A區')).toBe(0);
+    expect(Math.sign(naturalCompare('B2', 'B10'))).toBe(-Math.sign(naturalCompare('B10', 'B2')));
   });
 });

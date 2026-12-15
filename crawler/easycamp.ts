@@ -13,7 +13,7 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as cheerio from 'cheerio';
-import { classifyKind, classifySurface, zoneDims } from './classify';
+import { classifyKind, classifySurface, naturalCompare, zoneDims } from './classify';
 import type { Camp, CampData, Zone } from '../src/shared/types';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -131,6 +131,10 @@ function parseCamp(id: string, html: string): Camp | null {
       unit,
     });
   });
+
+  // The site lists a camp's zones in an order that changes between requests; sort so that
+  // an unchanged camp produces an identical file (and no spurious weekly pull request).
+  zones.sort((x, y) => naturalCompare(x.name, y.name) || naturalCompare(x.id, y.id));
 
   const lat = Number(ld?.geo?.latitude);
   const lng = Number(ld?.geo?.longitude);

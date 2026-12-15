@@ -47,23 +47,6 @@
      "unit": "帳"
     },
     {
-     "id": "6704",
-     "name": "喜樂區(2帳包區)",
-     "surface": "雨棚棧板",
-     "surfaceType": "deck",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "4.8M*5M",
-     "dims": [
-      {
-       "w": 4.8,
-       "l": 5
-      }
-     ],
-     "count": 1,
-     "unit": "區"
-    },
-    {
      "id": "6705",
      "name": "信實區",
      "surface": "雨棚棧板",
@@ -102,6 +85,23 @@
      "unit": "區"
     },
     {
+     "id": "6704",
+     "name": "喜樂區(2帳包區)",
+     "surface": "雨棚棧板",
+     "surfaceType": "deck",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "4.8M*5M",
+     "dims": [
+      {
+       "w": 4.8,
+       "l": 5
+      }
+     ],
+     "count": 1,
+     "unit": "區"
+    },
+    {
      "id": "6707",
      "name": "恩慈區(2帳包區)",
      "surface": "雨棚棧板",
@@ -115,6 +115,18 @@
        "l": 3.9
       }
      ],
+     "count": 1,
+     "unit": "區"
+    },
+    {
+     "id": "7244",
+     "name": "輕露營夢想區(2帳包區)",
+     "surface": "營位(含帳篷設備)",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
      "count": 1,
      "unit": "區"
     },
@@ -134,18 +146,6 @@
      ],
      "count": 1,
      "unit": "帳"
-    },
-    {
-     "id": "7244",
-     "name": "輕露營夢想區(2帳包區)",
-     "surface": "營位(含帳篷設備)",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "區"
     }
    ]
   },
@@ -353,25 +353,6 @@
      "unit": "帳"
     },
     {
-     "id": "5687",
-     "name": "C包區(3帳)",
-     "surface": "碎石",
-     "surfaceType": "gravel",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "(總)14M*24M",
-     "dims": [
-      {
-       "w": 14,
-       "l": 24,
-       "label": "全區",
-       "whole": true
-      }
-     ],
-     "count": 1,
-     "unit": "區"
-    },
-    {
      "id": "5691",
      "name": "C2包區(3帳)",
      "surface": "草地",
@@ -383,6 +364,25 @@
       {
        "w": 6,
        "l": 30,
+       "label": "全區",
+       "whole": true
+      }
+     ],
+     "count": 1,
+     "unit": "區"
+    },
+    {
+     "id": "5687",
+     "name": "C包區(3帳)",
+     "surface": "碎石",
+     "surfaceType": "gravel",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "(總)14M*24M",
+     "dims": [
+      {
+       "w": 14,
+       "l": 24,
        "label": "全區",
        "whole": true
       }
@@ -564,6 +564,42 @@
    "hasLayoutMap": true,
    "zones": [
     {
+     "id": "6419",
+     "name": "4人輕露營杜鵑區",
+     "surface": "不含衛浴、附床、寢具自備",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 2,
+     "unit": "間"
+    },
+    {
+     "id": "6507",
+     "name": "4人輕露營桂花區",
+     "surface": "含衛浴、附床、寢具自備",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 2,
+     "unit": "間"
+    },
+    {
+     "id": "6420",
+     "name": "4人輕露營紫牡丹區",
+     "surface": "不含衛浴、附床、寢具自備",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
      "id": "5445",
      "name": "A區",
      "surface": "碎石草皮+石棧板",
@@ -586,23 +622,6 @@
      "unit": "帳"
     },
     {
-     "id": "5447",
-     "name": "小A區",
-     "surface": "碎石草皮",
-     "surfaceType": "mixed",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5M*8M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 8
-      }
-     ],
-     "count": 2,
-     "unit": "帳"
-    },
-    {
      "id": "5450",
      "name": "B區",
      "surface": "碎石草皮",
@@ -617,23 +636,6 @@
       }
      ],
      "count": 3,
-     "unit": "帳"
-    },
-    {
-     "id": "5475",
-     "name": "F區",
-     "surface": "碎石",
-     "surfaceType": "gravel",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5.5M*8M",
-     "dims": [
-      {
-       "w": 5.5,
-       "l": 8
-      }
-     ],
-     "count": 7,
      "unit": "帳"
     },
     {
@@ -671,40 +673,38 @@
      "unit": "帳"
     },
     {
-     "id": "6419",
-     "name": "4人輕露營杜鵑區",
-     "surface": "不含衛浴、附床、寢具自備",
-     "surfaceType": "other",
+     "id": "5475",
+     "name": "F區",
+     "surface": "碎石",
+     "surfaceType": "gravel",
      "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 2,
-     "unit": "間"
+     "kind": "pitch",
+     "sizeRaw": "5.5M*8M",
+     "dims": [
+      {
+       "w": 5.5,
+       "l": 8
+      }
+     ],
+     "count": 7,
+     "unit": "帳"
     },
     {
-     "id": "6420",
-     "name": "4人輕露營紫牡丹區",
-     "surface": "不含衛浴、附床、寢具自備",
-     "surfaceType": "other",
+     "id": "5447",
+     "name": "小A區",
+     "surface": "碎石草皮",
+     "surfaceType": "mixed",
      "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "6507",
-     "name": "4人輕露營桂花區",
-     "surface": "含衛浴、附床、寢具自備",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
+     "kind": "pitch",
+     "sizeRaw": "5M*8M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 8
+      }
+     ],
      "count": 2,
-     "unit": "間"
+     "unit": "帳"
     }
    ]
   },
@@ -800,18 +800,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "1253",
-     "name": "楓香區",
-     "surface": "草地",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 5,
-     "unit": "帳"
-    },
-    {
      "id": "1251",
      "name": "庭園區",
      "surface": "草地",
@@ -821,6 +809,18 @@
      "sizeRaw": "",
      "dims": [],
      "count": 3,
+     "unit": "帳"
+    },
+    {
+     "id": "1253",
+     "name": "楓香區",
+     "surface": "草地",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 5,
      "unit": "帳"
     },
     {
@@ -856,23 +856,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "7477",
-     "name": "草皮區",
-     "surface": "草地混碎石",
-     "surfaceType": "mixed",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5M*8M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 8
-      }
-     ],
-     "count": 15,
-     "unit": "帳"
-    },
-    {
      "id": "7567",
      "name": "碎石區",
      "surface": "碎石",
@@ -887,6 +870,23 @@
       }
      ],
      "count": 6,
+     "unit": "帳"
+    },
+    {
+     "id": "7477",
+     "name": "草皮區",
+     "surface": "草地混碎石",
+     "surfaceType": "mixed",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5M*8M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 8
+      }
+     ],
+     "count": 15,
      "unit": "帳"
     },
     {
@@ -1152,6 +1152,52 @@
    "hasLayoutMap": true,
    "zones": [
     {
+     "id": "6311",
+     "name": "4人輕露營",
+     "surface": "限住四人",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "詳請見商品資訊",
+     "dims": [],
+     "count": 2,
+     "unit": "間"
+    },
+    {
+     "id": "6308",
+     "name": "楓葉草皮區",
+     "surface": "草皮",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "6M*6M",
+     "dims": [
+      {
+       "w": 6,
+       "l": 6
+      }
+     ],
+     "count": 5,
+     "unit": "帳"
+    },
+    {
+     "id": "7174",
+     "name": "楓葉雨棚區",
+     "surface": "雨棚碎石",
+     "surfaceType": "gravel",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "6M*6M",
+     "dims": [
+      {
+       "w": 6,
+       "l": 6
+      }
+     ],
+     "count": 4,
+     "unit": "帳"
+    },
+    {
      "id": "6309",
      "name": "櫻花草皮區",
      "surface": "草皮",
@@ -1186,27 +1232,10 @@
      "unit": "帳"
     },
     {
-     "id": "7174",
-     "name": "楓葉雨棚區",
-     "surface": "雨棚碎石",
+     "id": "7173",
+     "name": "茶花碎石區",
+     "surface": "碎石",
      "surfaceType": "gravel",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "6M*6M",
-     "dims": [
-      {
-       "w": 6,
-       "l": 6
-      }
-     ],
-     "count": 4,
-     "unit": "帳"
-    },
-    {
-     "id": "6308",
-     "name": "楓葉草皮區",
-     "surface": "草皮",
-     "surfaceType": "grass",
      "roofed": false,
      "kind": "pitch",
      "sizeRaw": "6M*6M",
@@ -1216,7 +1245,7 @@
        "l": 6
       }
      ],
-     "count": 5,
+     "count": 4,
      "unit": "帳"
     },
     {
@@ -1254,35 +1283,6 @@
      ],
      "count": 12,
      "unit": "帳"
-    },
-    {
-     "id": "7173",
-     "name": "茶花碎石區",
-     "surface": "碎石",
-     "surfaceType": "gravel",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "6M*6M",
-     "dims": [
-      {
-       "w": 6,
-       "l": 6
-      }
-     ],
-     "count": 4,
-     "unit": "帳"
-    },
-    {
-     "id": "6311",
-     "name": "4人輕露營",
-     "surface": "限住四人",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "詳請見商品資訊",
-     "dims": [],
-     "count": 2,
-     "unit": "間"
     }
    ]
   },
@@ -1304,64 +1304,6 @@
    "url": "https://www.easycamp.com.tw/Store_1644.html",
    "hasLayoutMap": true,
    "zones": [
-    {
-     "id": "7027",
-     "name": "景觀雨棚區(假日/連假/過年限包區訂位)",
-     "surface": "雨棚草皮",
-     "surfaceType": "grass",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "24Mx8Mx5H(最高點)/整區",
-     "dims": [
-      {
-       "w": 8,
-       "l": 24,
-       "h": 5,
-       "label": "全區",
-       "whole": true
-      }
-     ],
-     "count": 6,
-     "unit": "帳"
-    },
-    {
-     "id": "6806",
-     "name": "迷彩雨棚區",
-     "surface": "雨棚棧板",
-     "surfaceType": "deck",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "4.2Mx5.9Mx2.8H(最高點)",
-     "dims": [
-      {
-       "w": 4.2,
-       "l": 5.9,
-       "h": 2.8
-      }
-     ],
-     "count": 3,
-     "unit": "帳"
-    },
-    {
-     "id": "4095",
-     "name": "桂花雨棚區(假日/連假/過年限包區訂位)",
-     "surface": "雨棚碎石",
-     "surfaceType": "gravel",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "24Mx9Mx5H(最高點)/整區",
-     "dims": [
-      {
-       "w": 9,
-       "l": 24,
-       "h": 5,
-       "label": "全區",
-       "whole": true
-      }
-     ],
-     "count": 6,
-     "unit": "帳"
-    },
     {
      "id": "4093",
      "name": "A區草皮(假日/連假/過年限包區訂位、明年1/4起不限包區)",
@@ -1431,6 +1373,43 @@
      "unit": "帳"
     },
     {
+     "id": "4088",
+     "name": "F區草皮",
+     "surface": "草皮",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5Mx8M/帳",
+     "dims": [
+      {
+       "w": 5,
+       "l": 8
+      }
+     ],
+     "count": 7,
+     "unit": "帳"
+    },
+    {
+     "id": "7027",
+     "name": "景觀雨棚區(假日/連假/過年限包區訂位)",
+     "surface": "雨棚草皮",
+     "surfaceType": "grass",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "24Mx8Mx5H(最高點)/整區",
+     "dims": [
+      {
+       "w": 8,
+       "l": 24,
+       "h": 5,
+       "label": "全區",
+       "whole": true
+      }
+     ],
+     "count": 6,
+     "unit": "帳"
+    },
+    {
      "id": "4089",
      "name": "杏花雨棚區(假日/連假/過年限包區訂位)",
      "surface": "雨棚碎石",
@@ -1451,20 +1430,41 @@
      "unit": "帳"
     },
     {
-     "id": "4088",
-     "name": "F區草皮",
-     "surface": "草皮",
-     "surfaceType": "grass",
-     "roofed": false,
+     "id": "4095",
+     "name": "桂花雨棚區(假日/連假/過年限包區訂位)",
+     "surface": "雨棚碎石",
+     "surfaceType": "gravel",
+     "roofed": true,
      "kind": "pitch",
-     "sizeRaw": "5Mx8M/帳",
+     "sizeRaw": "24Mx9Mx5H(最高點)/整區",
      "dims": [
       {
-       "w": 5,
-       "l": 8
+       "w": 9,
+       "l": 24,
+       "h": 5,
+       "label": "全區",
+       "whole": true
       }
      ],
-     "count": 7,
+     "count": 6,
+     "unit": "帳"
+    },
+    {
+     "id": "6806",
+     "name": "迷彩雨棚區",
+     "surface": "雨棚棧板",
+     "surfaceType": "deck",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "4.2Mx5.9Mx2.8H(最高點)",
+     "dims": [
+      {
+       "w": 4.2,
+       "l": 5.9,
+       "h": 2.8
+      }
+     ],
+     "count": 3,
      "unit": "帳"
     }
    ]
@@ -1679,23 +1679,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "2093",
-     "name": "老鷹區",
-     "surface": "草地",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5M*9M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 9
-      }
-     ],
-     "count": 9,
-     "unit": "帳"
-    },
-    {
      "id": "2094",
      "name": "孔雀區",
      "surface": "草地",
@@ -1713,23 +1696,6 @@
      "unit": "帳"
     },
     {
-     "id": "2095",
-     "name": "鴕鳥區",
-     "surface": "草地",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5M*9M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 9
-      }
-     ],
-     "count": 3,
-     "unit": "帳"
-    },
-    {
      "id": "2096",
      "name": "竹雞區",
      "surface": "草地",
@@ -1744,6 +1710,40 @@
       }
      ],
      "count": 9,
+     "unit": "帳"
+    },
+    {
+     "id": "2093",
+     "name": "老鷹區",
+     "surface": "草地",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5M*9M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 9
+      }
+     ],
+     "count": 9,
+     "unit": "帳"
+    },
+    {
+     "id": "2095",
+     "name": "鴕鳥區",
+     "surface": "草地",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5M*9M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 9
+      }
+     ],
+     "count": 3,
      "unit": "帳"
     }
    ]
@@ -1830,18 +1830,6 @@
      "unit": "間"
     },
     {
-     "id": "6468",
-     "name": "F區景觀露營屋(禁煙)",
-     "surface": "共用衛浴",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "請參閱說明",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
      "id": "6284",
      "name": "F區景觀瑞士捲木屋(禁煙)",
      "surface": "附衛浴",
@@ -1851,6 +1839,18 @@
      "sizeRaw": "請參閱說明",
      "dims": [],
      "count": 3,
+     "unit": "間"
+    },
+    {
+     "id": "6468",
+     "name": "F區景觀露營屋(禁煙)",
+     "surface": "共用衛浴",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "請參閱說明",
+     "dims": [],
+     "count": 1,
      "unit": "間"
     },
     {
@@ -2075,6 +2075,23 @@
    "hasLayoutMap": true,
    "zones": [
     {
+     "id": "7787",
+     "name": "免搭帳棧板D區(限2大2小或3大/禁寵物)",
+     "surface": "水泥木棧板",
+     "surfaceType": "mixed",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "7Mx7M 附帳篷、客廳帳、桌椅等(詳見公告)",
+     "dims": [
+      {
+       "w": 7,
+       "l": 7
+      }
+     ],
+     "count": 4,
+     "unit": "帳"
+    },
+    {
      "id": "370",
      "name": "棧板C區",
      "surface": "碎石木棧板",
@@ -2095,23 +2112,6 @@
       }
      ],
      "count": 11,
-     "unit": "帳"
-    },
-    {
-     "id": "7787",
-     "name": "免搭帳棧板D區(限2大2小或3大/禁寵物)",
-     "surface": "水泥木棧板",
-     "surfaceType": "mixed",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "7Mx7M 附帳篷、客廳帳、桌椅等(詳見公告)",
-     "dims": [
-      {
-       "w": 7,
-       "l": 7
-      }
-     ],
-     "count": 4,
      "unit": "帳"
     },
     {
@@ -2222,18 +2222,6 @@
      "unit": "帳"
     },
     {
-     "id": "8443",
-     "name": "B區神殿帳",
-     "surface": "固定式帳棚",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 2,
-     "unit": "帳"
-    },
-    {
      "id": "7380",
      "name": "B區室內營位1 (六人入住)",
      "surface": "含獨立衛浴",
@@ -2256,6 +2244,18 @@
      "dims": [],
      "count": 1,
      "unit": "間"
+    },
+    {
+     "id": "8443",
+     "name": "B區神殿帳",
+     "surface": "固定式帳棚",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 2,
+     "unit": "帳"
     },
     {
      "id": "5642",
@@ -2467,23 +2467,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "642",
-     "name": "草地B區",
-     "surface": "草地營位",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5Mx8M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 8
-      }
-     ],
-     "count": 6,
-     "unit": "帳"
-    },
-    {
      "id": "2949",
      "name": "涵管C區",
      "surface": "雨棚水管屋(內附床墊床包、電燈、電插座及電風扇)",
@@ -2495,6 +2478,23 @@
       {
        "w": 1.88,
        "l": 1.88
+      }
+     ],
+     "count": 6,
+     "unit": "帳"
+    },
+    {
+     "id": "642",
+     "name": "草地B區",
+     "surface": "草地營位",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5Mx8M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 8
       }
      ],
      "count": 6,
@@ -2525,23 +2525,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "4896",
-     "name": "草皮區",
-     "surface": "草皮",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5Mx10M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 10
-      }
-     ],
-     "count": 8,
-     "unit": "帳"
-    },
-    {
      "id": "1536",
      "name": "戶外區(水泥碎石)",
      "surface": "水泥碎石",
@@ -2564,23 +2547,6 @@
      "unit": "帳"
     },
     {
-     "id": "830",
-     "name": "逍遙居(雨棚區)",
-     "surface": "水泥雨棚",
-     "surfaceType": "concrete",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "4.5Mx6.3M (此為雨棚內空間)",
-     "dims": [
-      {
-       "w": 4.5,
-       "l": 6.3
-      }
-     ],
-     "count": 3,
-     "unit": "帳"
-    },
-    {
      "id": "831",
      "name": "明月居(雨棚區)",
      "surface": "水泥雨棚",
@@ -2592,23 +2558,6 @@
       {
        "w": 5.5,
        "l": 5.5
-      }
-     ],
-     "count": 1,
-     "unit": "帳"
-    },
-    {
-     "id": "8671",
-     "name": "觀月樓(雨棚區)",
-     "surface": "水泥雨棚",
-     "surfaceType": "concrete",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "5Mx4.5M (此為雨棚的空間，不含前方碎石)",
-     "dims": [
-      {
-       "w": 4.5,
-       "l": 5
       }
      ],
      "count": 1,
@@ -2629,6 +2578,57 @@
       }
      ],
      "count": 8,
+     "unit": "帳"
+    },
+    {
+     "id": "4896",
+     "name": "草皮區",
+     "surface": "草皮",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5Mx10M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 10
+      }
+     ],
+     "count": 8,
+     "unit": "帳"
+    },
+    {
+     "id": "8671",
+     "name": "觀月樓(雨棚區)",
+     "surface": "水泥雨棚",
+     "surfaceType": "concrete",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "5Mx4.5M (此為雨棚的空間，不含前方碎石)",
+     "dims": [
+      {
+       "w": 4.5,
+       "l": 5
+      }
+     ],
+     "count": 1,
+     "unit": "帳"
+    },
+    {
+     "id": "830",
+     "name": "逍遙居(雨棚區)",
+     "surface": "水泥雨棚",
+     "surfaceType": "concrete",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "4.5Mx6.3M (此為雨棚內空間)",
+     "dims": [
+      {
+       "w": 4.5,
+       "l": 6.3
+      }
+     ],
+     "count": 3,
      "unit": "帳"
     }
    ]
@@ -2725,27 +2725,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "3775",
-     "name": "AA區(可搭2帳)",
-     "surface": "草皮",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5M*8M+4*3M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 8
-      },
-      {
-       "w": 3,
-       "l": 4
-      }
-     ],
-     "count": 1,
-     "unit": "區"
-    },
-    {
      "id": "1147",
      "name": "A0區(適合機露單人帳)",
      "surface": "草皮",
@@ -2795,6 +2774,27 @@
       {
        "w": 7,
        "l": 7.5
+      }
+     ],
+     "count": 1,
+     "unit": "區"
+    },
+    {
+     "id": "3775",
+     "name": "AA區(可搭2帳)",
+     "surface": "草皮",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5M*8M+4*3M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 8
+      },
+      {
+       "w": 3,
+       "l": 4
       }
      ],
      "count": 1,
@@ -2975,76 +2975,8 @@
      "unit": "帳"
     },
     {
-     "id": "7797",
-     "name": "紅屋",
-     "surface": "詳見營地須知",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "3M*6M",
-     "dims": [
-      {
-       "w": 3,
-       "l": 6
-      }
-     ],
-     "count": 1,
-     "unit": "間"
-    },
-    {
      "id": "7798",
      "name": "橙屋",
-     "surface": "詳見營地須知",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "3M*6M",
-     "dims": [
-      {
-       "w": 3,
-       "l": 6
-      }
-     ],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "7799",
-     "name": "綠屋",
-     "surface": "詳見營地須知",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "3M*6M",
-     "dims": [
-      {
-       "w": 3,
-       "l": 6
-      }
-     ],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "7800",
-     "name": "藍屋",
-     "surface": "詳見營地須知",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "3M*6M",
-     "dims": [
-      {
-       "w": 3,
-       "l": 6
-      }
-     ],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "7801",
-     "name": "紫屋",
      "surface": "詳見營地須知",
      "surfaceType": "other",
      "roofed": false,
@@ -3126,6 +3058,74 @@
      ],
      "count": 1,
      "unit": "間"
+    },
+    {
+     "id": "7797",
+     "name": "紅屋",
+     "surface": "詳見營地須知",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "3M*6M",
+     "dims": [
+      {
+       "w": 3,
+       "l": 6
+      }
+     ],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "7801",
+     "name": "紫屋",
+     "surface": "詳見營地須知",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "3M*6M",
+     "dims": [
+      {
+       "w": 3,
+       "l": 6
+      }
+     ],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "7799",
+     "name": "綠屋",
+     "surface": "詳見營地須知",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "3M*6M",
+     "dims": [
+      {
+       "w": 3,
+       "l": 6
+      }
+     ],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "7800",
+     "name": "藍屋",
+     "surface": "詳見營地須知",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "3M*6M",
+     "dims": [
+      {
+       "w": 3,
+       "l": 6
+      }
+     ],
+     "count": 1,
+     "unit": "間"
     }
    ]
   },
@@ -3148,88 +3148,6 @@
    "url": "https://www.easycamp.com.tw/Store_2076.html",
    "hasLayoutMap": true,
    "zones": [
-    {
-     "id": "1368",
-     "name": "D區草地",
-     "surface": "草地",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "4.5M*8M",
-     "dims": [
-      {
-       "w": 4.5,
-       "l": 8
-      }
-     ],
-     "count": 4,
-     "unit": "帳"
-    },
-    {
-     "id": "1372",
-     "name": "E區草地",
-     "surface": "草地",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "4.5M*8M",
-     "dims": [
-      {
-       "w": 4.5,
-       "l": 8
-      }
-     ],
-     "count": 2,
-     "unit": "帳"
-    },
-    {
-     "id": "4447",
-     "name": "二人露營屋(101)",
-     "surface": "獨立衛浴",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "入住上限2人",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "4448",
-     "name": "三人露營屋(202)",
-     "surface": "獨立衛浴",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "入住上限3人",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "4446",
-     "name": "四人景觀露營屋(203)",
-     "surface": "獨立衛浴",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "入住上限4人",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "4449",
-     "name": "四人露營屋(201)",
-     "surface": "共用衛浴",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "入住上限4人",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
     {
      "id": "5279",
      "name": "(1號)青蘋綠童話露營屋",
@@ -3339,6 +3257,88 @@
      "unit": "間"
     },
     {
+     "id": "1368",
+     "name": "D區草地",
+     "surface": "草地",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "4.5M*8M",
+     "dims": [
+      {
+       "w": 4.5,
+       "l": 8
+      }
+     ],
+     "count": 4,
+     "unit": "帳"
+    },
+    {
+     "id": "1372",
+     "name": "E區草地",
+     "surface": "草地",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "4.5M*8M",
+     "dims": [
+      {
+       "w": 4.5,
+       "l": 8
+      }
+     ],
+     "count": 2,
+     "unit": "帳"
+    },
+    {
+     "id": "4448",
+     "name": "三人露營屋(202)",
+     "surface": "獨立衛浴",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "入住上限3人",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "4447",
+     "name": "二人露營屋(101)",
+     "surface": "獨立衛浴",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "入住上限2人",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "4446",
+     "name": "四人景觀露營屋(203)",
+     "surface": "獨立衛浴",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "入住上限4人",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "4449",
+     "name": "四人露營屋(201)",
+     "surface": "共用衛浴",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "入住上限4人",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
      "id": "6295",
      "name": "神殿帳",
      "surface": "固定式帳篷",
@@ -3378,6 +3378,30 @@
    "url": "https://www.easycamp.com.tw/Store_2105.html",
    "hasLayoutMap": true,
    "zones": [
+    {
+     "id": "8955",
+     "name": "六角屋(禁煙/寵物)",
+     "surface": "2人免裝備/露營屋",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "附床、被頭、冷氣、桌椅等(詳見公告)",
+     "dims": [],
+     "count": 6,
+     "unit": "間"
+    },
+    {
+     "id": "8956",
+     "name": "四人車屋(禁煙/寵物)",
+     "surface": "4人免裝備/露營屋",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "附床、被頭、冷氣、桌椅等(詳見公告)",
+     "dims": [],
+     "count": 2,
+     "unit": "間"
+    },
     {
      "id": "1562",
      "name": "草皮A區",
@@ -3445,30 +3469,6 @@
      ],
      "count": 20,
      "unit": "帳"
-    },
-    {
-     "id": "8955",
-     "name": "六角屋(禁煙/寵物)",
-     "surface": "2人免裝備/露營屋",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "附床、被頭、冷氣、桌椅等(詳見公告)",
-     "dims": [],
-     "count": 6,
-     "unit": "間"
-    },
-    {
-     "id": "8956",
-     "name": "四人車屋(禁煙/寵物)",
-     "surface": "4人免裝備/露營屋",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "附床、被頭、冷氣、桌椅等(詳見公告)",
-     "dims": [],
-     "count": 2,
-     "unit": "間"
     }
    ]
   },
@@ -3661,8 +3661,8 @@
      "unit": "帳"
     },
     {
-     "id": "8765",
-     "name": "月駒 | 雙人神殿帳(禁菸)",
+     "id": "8472",
+     "name": "山景四人房(禁菸)",
      "surface": "免裝備輕露",
      "surfaceType": "other",
      "roofed": false,
@@ -3670,7 +3670,7 @@
      "sizeRaw": "詳請見商品資訊",
      "dims": [],
      "count": 1,
-     "unit": "帳"
+     "unit": "間"
     },
     {
      "id": "8473",
@@ -3682,6 +3682,18 @@
      "sizeRaw": "詳請見商品資訊",
      "dims": [],
      "count": 2,
+     "unit": "帳"
+    },
+    {
+     "id": "8765",
+     "name": "月駒 | 雙人神殿帳(禁菸)",
+     "surface": "免裝備輕露",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "詳請見商品資訊",
+     "dims": [],
+     "count": 1,
      "unit": "帳"
     },
     {
@@ -3707,18 +3719,6 @@
      "dims": [],
      "count": 2,
      "unit": "帳"
-    },
-    {
-     "id": "8472",
-     "name": "山景四人房(禁菸)",
-     "surface": "免裝備輕露",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "詳請見商品資訊",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
     }
    ]
   },
@@ -3742,6 +3742,30 @@
    "url": "https://www.easycamp.com.tw/Store_2155.html",
    "hasLayoutMap": true,
    "zones": [
+    {
+     "id": "6259",
+     "name": "8人露營屋(禁寵物)",
+     "surface": "含衛浴-此為露營客專用，故需自備寢具(棉被、枕頭)&盥洗用具",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "附彈簧床、床單、冷氣、吊扇、專用冰箱、桌椅、露台(詳見公告)",
+     "dims": [],
+     "count": 1,
+     "unit": "帳"
+    },
+    {
+     "id": "6533",
+     "name": "10人露營屋(禁寵物/限10人)",
+     "surface": "含衛浴-此為露營客專用，故需自備寢具(棉被、枕頭)",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "附軟墊、電扇3台、專用冰箱、桌椅、陽台(詳見公告)",
+     "dims": [],
+     "count": 1,
+     "unit": "帳"
+    },
     {
      "id": "1589",
      "name": "彩色大露台露營屋(禁寵物/限2大2幼童)",
@@ -3774,30 +3798,6 @@
      "roofed": false,
      "kind": "furnished",
      "sizeRaw": "附彈簧床、冷氣、電扇、桌椅、燈、插座(詳見公告)",
-     "dims": [],
-     "count": 1,
-     "unit": "帳"
-    },
-    {
-     "id": "6259",
-     "name": "8人露營屋(禁寵物)",
-     "surface": "含衛浴-此為露營客專用，故需自備寢具(棉被、枕頭)&盥洗用具",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "附彈簧床、床單、冷氣、吊扇、專用冰箱、桌椅、露台(詳見公告)",
-     "dims": [],
-     "count": 1,
-     "unit": "帳"
-    },
-    {
-     "id": "6533",
-     "name": "10人露營屋(禁寵物/限10人)",
-     "surface": "含衛浴-此為露營客專用，故需自備寢具(棉被、枕頭)",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "附軟墊、電扇3台、專用冰箱、桌椅、陽台(詳見公告)",
      "dims": [],
      "count": 1,
      "unit": "帳"
@@ -4098,38 +4098,122 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "7526",
-     "name": "雨棚區",
-     "surface": "水泥雨棚",
-     "surfaceType": "concrete",
-     "roofed": true,
+     "id": "2537",
+     "name": "1號草地區",
+     "surface": "草地",
+     "surfaceType": "grass",
+     "roofed": false,
      "kind": "pitch",
-     "sizeRaw": "5M*6M 高3M",
+     "sizeRaw": "5M*8M",
      "dims": [
       {
        "w": 5,
-       "l": 6,
-       "h": 3
+       "l": 8
+      }
+     ],
+     "count": 1,
+     "unit": "帳"
+    },
+    {
+     "id": "7524",
+     "name": "2號草地區",
+     "surface": "草地",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5M*8M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 8
+      }
+     ],
+     "count": 1,
+     "unit": "帳"
+    },
+    {
+     "id": "2538",
+     "name": "3號草地區",
+     "surface": "草地",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5M*8M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 8
+      }
+     ],
+     "count": 3,
+     "unit": "帳"
+    },
+    {
+     "id": "7122",
+     "name": "5號草地區",
+     "surface": "草地",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "4M*8M",
+     "dims": [
+      {
+       "w": 4,
+       "l": 8
       }
      ],
      "count": 4,
      "unit": "帳"
     },
     {
-     "id": "7510",
-     "name": "涼亭區",
-     "surface": "木棧板",
-     "surfaceType": "deck",
+     "id": "2539",
+     "name": "7號草地區",
+     "surface": "草地",
+     "surfaceType": "grass",
      "roofed": false,
      "kind": "pitch",
-     "sizeRaw": "3.6Mx3.6M",
+     "sizeRaw": "5M*8M",
      "dims": [
       {
-       "w": 3.6,
-       "l": 3.6
+       "w": 5,
+       "l": 8
       }
      ],
-     "count": 1,
+     "count": 7,
+     "unit": "帳"
+    },
+    {
+     "id": "7123",
+     "name": "9號草地區",
+     "surface": "草地",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "4M*8M",
+     "dims": [
+      {
+       "w": 4,
+       "l": 8
+      }
+     ],
+     "count": 5,
+     "unit": "帳"
+    },
+    {
+     "id": "7525",
+     "name": "10號草地區",
+     "surface": "草地",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "4M*8M",
+     "dims": [
+      {
+       "w": 4,
+       "l": 8
+      }
+     ],
+     "count": 5,
      "unit": "帳"
     },
     {
@@ -4235,108 +4319,6 @@
      "unit": "帳"
     },
     {
-     "id": "2537",
-     "name": "1號草地區",
-     "surface": "草地",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5M*8M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 8
-      }
-     ],
-     "count": 1,
-     "unit": "帳"
-    },
-    {
-     "id": "7524",
-     "name": "2號草地區",
-     "surface": "草地",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5M*8M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 8
-      }
-     ],
-     "count": 1,
-     "unit": "帳"
-    },
-    {
-     "id": "2538",
-     "name": "3號草地區",
-     "surface": "草地",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5M*8M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 8
-      }
-     ],
-     "count": 3,
-     "unit": "帳"
-    },
-    {
-     "id": "7122",
-     "name": "5號草地區",
-     "surface": "草地",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "4M*8M",
-     "dims": [
-      {
-       "w": 4,
-       "l": 8
-      }
-     ],
-     "count": 4,
-     "unit": "帳"
-    },
-    {
-     "id": "2539",
-     "name": "7號草地區",
-     "surface": "草地",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5M*8M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 8
-      }
-     ],
-     "count": 7,
-     "unit": "帳"
-    },
-    {
-     "id": "7123",
-     "name": "9號草地區",
-     "surface": "草地",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "4M*8M",
-     "dims": [
-      {
-       "w": 4,
-       "l": 8
-      }
-     ],
-     "count": 5,
-     "unit": "帳"
-    },
-    {
      "id": "1797",
      "name": "免搭帳輕露營A(寢具需自備)",
      "surface": "含衛浴",
@@ -4349,20 +4331,38 @@
      "unit": "套"
     },
     {
-     "id": "7525",
-     "name": "10號草地區",
-     "surface": "草地",
-     "surfaceType": "grass",
+     "id": "7510",
+     "name": "涼亭區",
+     "surface": "木棧板",
+     "surfaceType": "deck",
      "roofed": false,
      "kind": "pitch",
-     "sizeRaw": "4M*8M",
+     "sizeRaw": "3.6Mx3.6M",
      "dims": [
       {
-       "w": 4,
-       "l": 8
+       "w": 3.6,
+       "l": 3.6
       }
      ],
-     "count": 5,
+     "count": 1,
+     "unit": "帳"
+    },
+    {
+     "id": "7526",
+     "name": "雨棚區",
+     "surface": "水泥雨棚",
+     "surfaceType": "concrete",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "5M*6M 高3M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 6,
+       "h": 3
+      }
+     ],
+     "count": 4,
      "unit": "帳"
     }
    ]
@@ -4390,6 +4390,24 @@
    "url": "https://www.easycamp.com.tw/Store_2164.html",
    "hasLayoutMap": true,
    "zones": [
+    {
+     "id": "6330",
+     "name": "水岸大雨棚區(平日限包區)",
+     "surface": "雨棚水泥",
+     "surfaceType": "concrete",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "4.5M*8M*高2.4M",
+     "dims": [
+      {
+       "w": 4.5,
+       "l": 8,
+       "h": 2.4
+      }
+     ],
+     "count": 5,
+     "unit": "帳"
+    },
     {
      "id": "1844",
      "name": "草地區(平日限包區)",
@@ -4424,24 +4442,6 @@
      ],
      "count": 7,
      "unit": "帳"
-    },
-    {
-     "id": "6330",
-     "name": "水岸大雨棚區(平日限包區)",
-     "surface": "雨棚水泥",
-     "surfaceType": "concrete",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "4.5M*8M*高2.4M",
-     "dims": [
-      {
-       "w": 4.5,
-       "l": 8,
-       "h": 2.4
-      }
-     ],
-     "count": 5,
-     "unit": "帳"
     }
    ]
   },
@@ -4465,25 +4465,8 @@
    "hasLayoutMap": false,
    "zones": [
     {
-     "id": "1884",
-     "name": "雨棚棧板區",
-     "surface": "木棧板",
-     "surfaceType": "deck",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "3.5M*3.5M",
-     "dims": [
-      {
-       "w": 3.5,
-       "l": 3.5
-      }
-     ],
-     "count": 4,
-     "unit": "帳"
-    },
-    {
-     "id": "1885",
-     "name": "雙人輕露營",
+     "id": "1887",
+     "name": "六人輕露營",
      "surface": "含廁所，淋浴間於一樓共用",
      "surfaceType": "other",
      "roofed": false,
@@ -4506,8 +4489,8 @@
      "unit": "間"
     },
     {
-     "id": "1887",
-     "name": "六人輕露營",
+     "id": "1885",
+     "name": "雙人輕露營",
      "surface": "含廁所，淋浴間於一樓共用",
      "surfaceType": "other",
      "roofed": false,
@@ -4516,6 +4499,23 @@
      "dims": [],
      "count": 1,
      "unit": "間"
+    },
+    {
+     "id": "1884",
+     "name": "雨棚棧板區",
+     "surface": "木棧板",
+     "surfaceType": "deck",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "3.5M*3.5M",
+     "dims": [
+      {
+       "w": 3.5,
+       "l": 3.5
+      }
+     ],
+     "count": 4,
+     "unit": "帳"
     }
    ]
   },
@@ -4695,6 +4695,18 @@
      "unit": "帳"
     },
     {
+     "id": "6398",
+     "name": "A區造型屋",
+     "surface": "免裝備",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "詳請見商品資訊",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
      "id": "2187",
      "name": "B區",
      "surface": "草皮混碎石",
@@ -4712,6 +4724,18 @@
      "unit": "帳"
     },
     {
+     "id": "6153",
+     "name": "B區造型屋",
+     "surface": "免裝備",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "詳請見商品資訊",
+     "dims": [],
+     "count": 2,
+     "unit": "間"
+    },
+    {
      "id": "2188",
      "name": "C區",
      "surface": "草地",
@@ -4727,30 +4751,6 @@
      ],
      "count": 6,
      "unit": "帳"
-    },
-    {
-     "id": "6398",
-     "name": "A區造型屋",
-     "surface": "免裝備",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "詳請見商品資訊",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "6153",
-     "name": "B區造型屋",
-     "surface": "免裝備",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "詳請見商品資訊",
-     "dims": [],
-     "count": 2,
-     "unit": "間"
     },
     {
      "id": "6399",
@@ -4799,6 +4799,18 @@
    "hasLayoutMap": true,
    "zones": [
     {
+     "id": "8668",
+     "name": "4人露營屋(含衛浴)",
+     "surface": "露營屋含衛浴",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "附加大雙人床*2、枕頭*4、棉被*2、冷氣(詳見公告)",
+     "dims": [],
+     "count": 2,
+     "unit": "帳"
+    },
+    {
      "id": "2834",
      "name": "雨棚區",
      "surface": "雨棚水泥區",
@@ -4813,18 +4825,6 @@
       }
      ],
      "count": 7,
-     "unit": "帳"
-    },
-    {
-     "id": "8668",
-     "name": "4人露營屋(含衛浴)",
-     "surface": "露營屋含衛浴",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "附加大雙人床*2、枕頭*4、棉被*2、冷氣(詳見公告)",
-     "dims": [],
-     "count": 2,
      "unit": "帳"
     }
    ]
@@ -4850,6 +4850,114 @@
    "url": "https://www.easycamp.com.tw/Store_2225.html",
    "hasLayoutMap": true,
    "zones": [
+    {
+     "id": "8833",
+     "name": "太陽露營屋",
+     "surface": "四人露營屋(含衛浴)",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "3222",
+     "name": "彩橘露營屋",
+     "surface": "六人露營屋(含衛浴)",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "5588",
+     "name": "梅-露營屋",
+     "surface": "四人露營屋(含衛浴)",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "6816",
+     "name": "瑞兔露營屋",
+     "surface": "四人露營屋(含衛浴)",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "6815",
+     "name": "祥兔露營屋",
+     "surface": "四人露營屋(含衛浴)",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "5590",
+     "name": "竹-露營屋",
+     "surface": "四人露營屋(含衛浴)",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "5591",
+     "name": "菊-露營屋",
+     "surface": "四人露營屋(含衛浴)",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "5589",
+     "name": "蘭-露營屋",
+     "surface": "四人露營屋(含衛浴)",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "3221",
+     "name": "金橘露營屋",
+     "surface": "六人露營屋(含衛浴)",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
     {
      "id": "3352",
      "name": "雨棚A區",
@@ -4938,114 +5046,6 @@
      ],
      "count": 6,
      "unit": "帳"
-    },
-    {
-     "id": "3221",
-     "name": "金橘露營屋",
-     "surface": "六人露營屋(含衛浴)",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "3222",
-     "name": "彩橘露營屋",
-     "surface": "六人露營屋(含衛浴)",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "5588",
-     "name": "梅-露營屋",
-     "surface": "四人露營屋(含衛浴)",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "5589",
-     "name": "蘭-露營屋",
-     "surface": "四人露營屋(含衛浴)",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "5590",
-     "name": "竹-露營屋",
-     "surface": "四人露營屋(含衛浴)",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "5591",
-     "name": "菊-露營屋",
-     "surface": "四人露營屋(含衛浴)",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "6815",
-     "name": "祥兔露營屋",
-     "surface": "四人露營屋(含衛浴)",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "6816",
-     "name": "瑞兔露營屋",
-     "surface": "四人露營屋(含衛浴)",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "8833",
-     "name": "太陽露營屋",
-     "surface": "四人露營屋(含衛浴)",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
     }
    ]
   },
@@ -5068,23 +5068,6 @@
    "url": "https://www.easycamp.com.tw/Store_2305.html",
    "hasLayoutMap": true,
    "zones": [
-    {
-     "id": "2966",
-     "name": "露天草皮區 (2027/1/4起下架)",
-     "surface": "草地",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5.6Mx8.8M",
-     "dims": [
-      {
-       "w": 5.6,
-       "l": 8.8
-      }
-     ],
-     "count": 6,
-     "unit": "帳"
-    },
     {
      "id": "7407",
      "name": "雨棚A1-A16",
@@ -5134,6 +5117,23 @@
       }
      ],
      "count": 1,
+     "unit": "帳"
+    },
+    {
+     "id": "2965",
+     "name": "雨棚B景觀後區",
+     "surface": "雨棚碎石",
+     "surfaceType": "gravel",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "4.7M*6M (附地墊及桌椅)",
+     "dims": [
+      {
+       "w": 4.7,
+       "l": 6
+      }
+     ],
+     "count": 13,
      "unit": "帳"
     },
     {
@@ -5188,20 +5188,20 @@
      "unit": "帳"
     },
     {
-     "id": "2965",
-     "name": "雨棚B景觀後區",
-     "surface": "雨棚碎石",
-     "surfaceType": "gravel",
-     "roofed": true,
+     "id": "2966",
+     "name": "露天草皮區 (2027/1/4起下架)",
+     "surface": "草地",
+     "surfaceType": "grass",
+     "roofed": false,
      "kind": "pitch",
-     "sizeRaw": "4.7M*6M (附地墊及桌椅)",
+     "sizeRaw": "5.6Mx8.8M",
      "dims": [
       {
-       "w": 4.7,
-       "l": 6
+       "w": 5.6,
+       "l": 8.8
       }
      ],
-     "count": 13,
+     "count": 6,
      "unit": "帳"
     }
    ]
@@ -5282,20 +5282,15 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "3246",
-     "name": "水舞區",
-     "surface": "草皮混碎石",
-     "surfaceType": "mixed",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5M*8M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 8
-      }
-     ],
-     "count": 7,
+     "id": "8653",
+     "name": "室內營位(4人免裝備)",
+     "surface": "免裝備露營",
+     "surfaceType": "other",
+     "roofed": true,
+     "kind": "furnished",
+     "sizeRaw": "請參閱商品說明",
+     "dims": [],
+     "count": 1,
      "unit": "帳"
     },
     {
@@ -5316,15 +5311,20 @@
      "unit": "帳"
     },
     {
-     "id": "8653",
-     "name": "室內營位(4人免裝備)",
-     "surface": "免裝備露營",
-     "surfaceType": "other",
-     "roofed": true,
-     "kind": "furnished",
-     "sizeRaw": "請參閱商品說明",
-     "dims": [],
-     "count": 1,
+     "id": "3246",
+     "name": "水舞區",
+     "surface": "草皮混碎石",
+     "surfaceType": "mixed",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5M*8M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 8
+      }
+     ],
+     "count": 7,
      "unit": "帳"
     }
    ]
@@ -5351,6 +5351,42 @@
    "url": "https://www.easycamp.com.tw/Store_2312.html",
    "hasLayoutMap": true,
    "zones": [
+    {
+     "id": "7399",
+     "name": "VIP雨棚區(限訂包區)",
+     "surface": "雨棚木棧板",
+     "surfaceType": "deck",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "12X7公尺(全區)",
+     "dims": [
+      {
+       "w": 7,
+       "l": 12,
+       "label": "全區",
+       "whole": true
+      }
+     ],
+     "count": 3,
+     "unit": "帳"
+    },
+    {
+     "id": "3248",
+     "name": "景觀區(連假/過年限訂包區)",
+     "surface": "雨棚木棧板",
+     "surfaceType": "deck",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "4x4公尺",
+     "dims": [
+      {
+       "w": 4,
+       "l": 4
+      }
+     ],
+     "count": 3,
+     "unit": "帳"
+    },
     {
      "id": "3247",
      "name": "草地A區",
@@ -5383,42 +5419,6 @@
       }
      ],
      "count": 4,
-     "unit": "帳"
-    },
-    {
-     "id": "3248",
-     "name": "景觀區(連假/過年限訂包區)",
-     "surface": "雨棚木棧板",
-     "surfaceType": "deck",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "4x4公尺",
-     "dims": [
-      {
-       "w": 4,
-       "l": 4
-      }
-     ],
-     "count": 3,
-     "unit": "帳"
-    },
-    {
-     "id": "7399",
-     "name": "VIP雨棚區(限訂包區)",
-     "surface": "雨棚木棧板",
-     "surfaceType": "deck",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "12X7公尺(全區)",
-     "dims": [
-      {
-       "w": 7,
-       "l": 12,
-       "label": "全區",
-       "whole": true
-      }
-     ],
-     "count": 3,
      "unit": "帳"
     }
    ]
@@ -5742,6 +5742,54 @@
      "unit": "帳"
     },
     {
+     "id": "3527",
+     "name": "B3球型帳",
+     "surface": "限住2大2小",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "4米",
+     "dims": [],
+     "count": 1,
+     "unit": "帳"
+    },
+    {
+     "id": "3528",
+     "name": "B4球型帳",
+     "surface": "限住2大2小",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "4米",
+     "dims": [],
+     "count": 1,
+     "unit": "帳"
+    },
+    {
+     "id": "3529",
+     "name": "B5球型帳",
+     "surface": "限住2大2小",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "4米",
+     "dims": [],
+     "count": 1,
+     "unit": "帳"
+    },
+    {
+     "id": "3530",
+     "name": "B6球型帳",
+     "surface": "基本入住4人",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "6米",
+     "dims": [],
+     "count": 1,
+     "unit": "帳"
+    },
+    {
      "id": "3524",
      "name": "B碎石包區(內含B1-B2共2帳)",
      "surface": "碎石區",
@@ -5822,52 +5870,16 @@
      "unit": "帳"
     },
     {
-     "id": "3527",
-     "name": "B3球型帳",
-     "surface": "限住2大2小",
+     "id": "8165",
+     "name": "太空艙(H區)",
+     "surface": "可住4大(無法加人)",
      "surfaceType": "other",
      "roofed": false,
      "kind": "furnished",
-     "sizeRaw": "4米",
+     "sizeRaw": "9米",
      "dims": [],
      "count": 1,
-     "unit": "帳"
-    },
-    {
-     "id": "3528",
-     "name": "B4球型帳",
-     "surface": "限住2大2小",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "4米",
-     "dims": [],
-     "count": 1,
-     "unit": "帳"
-    },
-    {
-     "id": "3529",
-     "name": "B5球型帳",
-     "surface": "限住2大2小",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "4米",
-     "dims": [],
-     "count": 1,
-     "unit": "帳"
-    },
-    {
-     "id": "3530",
-     "name": "B6球型帳",
-     "surface": "基本入住4人",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "6米",
-     "dims": [],
-     "count": 1,
-     "unit": "帳"
+     "unit": "間"
     },
     {
      "id": "6518",
@@ -5880,18 +5892,6 @@
      "dims": [],
      "count": 1,
      "unit": "區"
-    },
-    {
-     "id": "8165",
-     "name": "太空艙(H區)",
-     "surface": "可住4大(無法加人)",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "9米",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
     }
    ]
   },
@@ -5914,41 +5914,6 @@
    "url": "https://www.easycamp.com.tw/Store_2342.html",
    "hasLayoutMap": true,
    "zones": [
-    {
-     "id": "3972",
-     "name": "快樂1區(草皮)",
-     "surface": "草皮",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "7M*8M",
-     "dims": [
-      {
-       "w": 7,
-       "l": 8
-      }
-     ],
-     "count": 2,
-     "unit": "帳"
-    },
-    {
-     "id": "3975",
-     "name": "快樂2區(雨棚)",
-     "surface": "雨棚碎石",
-     "surfaceType": "gravel",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "4.5M*6M(高3M)",
-     "dims": [
-      {
-       "w": 4.5,
-       "l": 6,
-       "h": 3
-      }
-     ],
-     "count": 5,
-     "unit": "帳"
-    },
     {
      "id": "3976",
      "name": "幸福區(雨棚)",
@@ -5986,6 +5951,41 @@
      "unit": "帳"
     },
     {
+     "id": "3972",
+     "name": "快樂1區(草皮)",
+     "surface": "草皮",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "7M*8M",
+     "dims": [
+      {
+       "w": 7,
+       "l": 8
+      }
+     ],
+     "count": 2,
+     "unit": "帳"
+    },
+    {
+     "id": "3975",
+     "name": "快樂2區(雨棚)",
+     "surface": "雨棚碎石",
+     "surfaceType": "gravel",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "4.5M*6M(高3M)",
+     "dims": [
+      {
+       "w": 4.5,
+       "l": 6,
+       "h": 3
+      }
+     ],
+     "count": 5,
+     "unit": "帳"
+    },
+    {
      "id": "3978",
      "name": "美滿區(雨棚)",
      "surface": "雨棚碎石",
@@ -6003,6 +6003,18 @@
      "unit": "帳"
     },
     {
+     "id": "7032",
+     "name": "藏美景觀雙人屋",
+     "surface": "民宿雙人房",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "住房區共用衛浴",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
      "id": "7025",
      "name": "蘇珊四人房(1號屋)",
      "surface": "民宿四人房",
@@ -6018,18 +6030,6 @@
      "id": "7031",
      "name": "蘇珊四人房(2號屋)",
      "surface": "民宿四人房",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "住房區共用衛浴",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "7032",
-     "name": "藏美景觀雙人屋",
-     "surface": "民宿雙人房",
      "surfaceType": "other",
      "roofed": false,
      "kind": "furnished",
@@ -6119,23 +6119,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "3631",
-     "name": "一園區-Tali達利區",
-     "surface": "碎石草地",
-     "surfaceType": "mixed",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "6M*12M",
-     "dims": [
-      {
-       "w": 6,
-       "l": 12
-      }
-     ],
-     "count": 1,
-     "unit": "帳"
-    },
-    {
      "id": "3632",
      "name": "一園區-Amuy阿木依區",
      "surface": "碎石草地",
@@ -6170,6 +6153,23 @@
      "unit": "帳"
     },
     {
+     "id": "3631",
+     "name": "一園區-Tali達利區",
+     "surface": "碎石草地",
+     "surfaceType": "mixed",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "6M*12M",
+     "dims": [
+      {
+       "w": 6,
+       "l": 12
+      }
+     ],
+     "count": 1,
+     "unit": "帳"
+    },
+    {
      "id": "7810",
      "name": "一園區-Yukan尤淦包區(可搭3帳)",
      "surface": "碎石草地",
@@ -6187,8 +6187,8 @@
      "unit": "區"
     },
     {
-     "id": "8431",
-     "name": "二園區-Rusa魯薩包區 (可搭3帳)",
+     "id": "8433",
+     "name": "二園區-Ruku魯固包區 (可搭3帳)",
      "surface": "碎石草皮",
      "surfaceType": "mixed",
      "roofed": false,
@@ -6204,8 +6204,8 @@
      "unit": "區"
     },
     {
-     "id": "8433",
-     "name": "二園區-Ruku魯固包區 (可搭3帳)",
+     "id": "8431",
+     "name": "二園區-Rusa魯薩包區 (可搭3帳)",
      "surface": "碎石草皮",
      "surfaceType": "mixed",
      "roofed": false,
@@ -6315,6 +6315,18 @@
      "unit": "帳"
     },
     {
+     "id": "3731",
+     "name": "四人客房",
+     "surface": "住4人，附衛浴",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 5,
+     "unit": "間"
+    },
+    {
      "id": "6679",
      "name": "雨棚區",
      "surface": "雨棚水泥",
@@ -6330,18 +6342,6 @@
      ],
      "count": 8,
      "unit": "帳"
-    },
-    {
-     "id": "3731",
-     "name": "四人客房",
-     "surface": "住4人，附衛浴",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 5,
-     "unit": "間"
     }
    ]
   },
@@ -6363,6 +6363,35 @@
    "url": "https://www.easycamp.com.tw/Store_2369.html",
    "hasLayoutMap": true,
    "zones": [
+    {
+     "id": "8070",
+     "name": "四人露營屋(營本區)",
+     "surface": "免裝備",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "詳請見商品資訊",
+     "dims": [],
+     "count": 2,
+     "unit": "帳"
+    },
+    {
+     "id": "8069",
+     "name": "星空區(10帳包區)",
+     "surface": "草地",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5M*8M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 8
+      }
+     ],
+     "count": 1,
+     "unit": "區"
+    },
     {
      "id": "3944",
      "name": "草地A區",
@@ -6432,23 +6461,6 @@
      "unit": "帳"
     },
     {
-     "id": "3936",
-     "name": "雨棚E區",
-     "surface": "雨棚",
-     "surfaceType": "other",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "4M*12M",
-     "dims": [
-      {
-       "w": 4,
-       "l": 12
-      }
-     ],
-     "count": 5,
-     "unit": "帳"
-    },
-    {
      "id": "8067",
      "name": "草地F區",
      "surface": "草地",
@@ -6483,32 +6495,20 @@
      "unit": "帳"
     },
     {
-     "id": "8069",
-     "name": "星空區(10帳包區)",
-     "surface": "草地",
-     "surfaceType": "grass",
-     "roofed": false,
+     "id": "3936",
+     "name": "雨棚E區",
+     "surface": "雨棚",
+     "surfaceType": "other",
+     "roofed": true,
      "kind": "pitch",
-     "sizeRaw": "5M*8M",
+     "sizeRaw": "4M*12M",
      "dims": [
       {
-       "w": 5,
-       "l": 8
+       "w": 4,
+       "l": 12
       }
      ],
-     "count": 1,
-     "unit": "區"
-    },
-    {
-     "id": "8070",
-     "name": "四人露營屋(營本區)",
-     "surface": "免裝備",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "詳請見商品資訊",
-     "dims": [],
-     "count": 2,
+     "count": 5,
      "unit": "帳"
     }
    ]
@@ -6713,23 +6713,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "4510",
-     "name": "景觀區(禁煙/寵物)",
-     "surface": "碎石",
-     "surfaceType": "gravel",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5Mx8M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 8
-      }
-     ],
-     "count": 10,
-     "unit": "帳"
-    },
-    {
      "id": "4511",
      "name": "後花園雨棚區(禁煙/寵物)",
      "surface": "碎石雨棚",
@@ -6745,6 +6728,23 @@
       }
      ],
      "count": 4,
+     "unit": "帳"
+    },
+    {
+     "id": "4510",
+     "name": "景觀區(禁煙/寵物)",
+     "surface": "碎石",
+     "surfaceType": "gravel",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5Mx8M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 8
+      }
+     ],
+     "count": 10,
      "unit": "帳"
     },
     {
@@ -6785,23 +6785,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "4496",
-     "name": "松木區",
-     "surface": "草皮",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "6M*8M",
-     "dims": [
-      {
-       "w": 6,
-       "l": 8
-      }
-     ],
-     "count": 4,
-     "unit": "帳"
-    },
-    {
      "id": "4499",
      "name": "大樹區",
      "surface": "草皮",
@@ -6816,6 +6799,40 @@
       }
      ],
      "count": 3,
+     "unit": "帳"
+    },
+    {
+     "id": "8879",
+     "name": "杜鵑區包區(可搭2帳)",
+     "surface": "草皮",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "10M*6M",
+     "dims": [
+      {
+       "w": 6,
+       "l": 10
+      }
+     ],
+     "count": 1,
+     "unit": "區"
+    },
+    {
+     "id": "4496",
+     "name": "松木區",
+     "surface": "草皮",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "6M*8M",
+     "dims": [
+      {
+       "w": 6,
+       "l": 8
+      }
+     ],
+     "count": 4,
      "unit": "帳"
     },
     {
@@ -6851,23 +6868,6 @@
      ],
      "count": 2,
      "unit": "帳"
-    },
-    {
-     "id": "8879",
-     "name": "杜鵑區包區(可搭2帳)",
-     "surface": "草皮",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "10M*6M",
-     "dims": [
-      {
-       "w": 6,
-       "l": 10
-      }
-     ],
-     "count": 1,
-     "unit": "區"
     }
    ]
   },
@@ -6891,18 +6891,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "8734",
-     "name": "水岸區狩獵帳(禁菸/寵物)(恕不加人)",
-     "surface": "固定式帳篷",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "裝備於營地需知記載",
-     "dims": [],
-     "count": 3,
-     "unit": "帳"
-    },
-    {
      "id": "8735",
      "name": "星光區狩獵帳(禁菸/寵物/營火/烤肉)(恕不加人)",
      "surface": "固定式帳篷",
@@ -6912,6 +6900,18 @@
      "sizeRaw": "裝備於營地需知記載",
      "dims": [],
      "count": 2,
+     "unit": "帳"
+    },
+    {
+     "id": "8734",
+     "name": "水岸區狩獵帳(禁菸/寵物)(恕不加人)",
+     "surface": "固定式帳篷",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "裝備於營地需知記載",
+     "dims": [],
+     "count": 3,
      "unit": "帳"
     },
     {
@@ -7240,40 +7240,6 @@
      "unit": "帳"
     },
     {
-     "id": "5751",
-     "name": "(二)草皮I區",
-     "surface": "草皮",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "6M*8M",
-     "dims": [
-      {
-       "w": 6,
-       "l": 8
-      }
-     ],
-     "count": 3,
-     "unit": "帳"
-    },
-    {
-     "id": "6649",
-     "name": "(二)碎石I區",
-     "surface": "碎石",
-     "surfaceType": "gravel",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "6M*8M",
-     "dims": [
-      {
-       "w": 6,
-       "l": 8
-      }
-     ],
-     "count": 3,
-     "unit": "帳"
-    },
-    {
      "id": "5752",
      "name": "(二)J區",
      "surface": "草皮",
@@ -7322,6 +7288,40 @@
       }
      ],
      "count": 4,
+     "unit": "帳"
+    },
+    {
+     "id": "6649",
+     "name": "(二)碎石I區",
+     "surface": "碎石",
+     "surfaceType": "gravel",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "6M*8M",
+     "dims": [
+      {
+       "w": 6,
+       "l": 8
+      }
+     ],
+     "count": 3,
+     "unit": "帳"
+    },
+    {
+     "id": "5751",
+     "name": "(二)草皮I區",
+     "surface": "草皮",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "6M*8M",
+     "dims": [
+      {
+       "w": 6,
+       "l": 8
+      }
+     ],
+     "count": 3,
      "unit": "帳"
     },
     {
@@ -7495,23 +7495,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "4856",
-     "name": "雨棚A區(限包區3帳)",
-     "surface": "雨棚木棧板",
-     "surfaceType": "deck",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "5.2M*8.3M；另有AA包區(詳見內文)",
-     "dims": [
-      {
-       "w": 5.2,
-       "l": 8.3
-      }
-     ],
-     "count": 1,
-     "unit": "區"
-    },
-    {
      "id": "4860",
      "name": "B區",
      "surface": "木棧板",
@@ -7567,23 +7550,6 @@
      "unit": "區"
     },
     {
-     "id": "4863",
-     "name": "獨立區",
-     "surface": "木棧板(附獨立衛浴)",
-     "surfaceType": "deck",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5.2M*8.3M",
-     "dims": [
-      {
-       "w": 5.2,
-       "l": 8.3
-      }
-     ],
-     "count": 1,
-     "unit": "帳"
-    },
-    {
      "id": "7756",
      "name": "VIP區(一帳一衛浴)",
      "surface": "木棧板+雨棚",
@@ -7601,30 +7567,6 @@
      "unit": "帳"
     },
     {
-     "id": "6014",
-     "name": "雙人輕露營A",
-     "surface": "不含衛浴",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "無附早餐",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "4857",
-     "name": "四人輕露營A",
-     "surface": "含衛浴",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "無附早餐",
-     "dims": [],
-     "count": 3,
-     "unit": "間"
-    },
-    {
      "id": "4858",
      "name": "六人輕露營A",
      "surface": "含衛浴",
@@ -7637,18 +7579,6 @@
      "unit": "間"
     },
     {
-     "id": "8499",
-     "name": "阿木蒙古包",
-     "surface": "一帳一衛浴",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "無附早餐",
-     "dims": [],
-     "count": 1,
-     "unit": "帳"
-    },
-    {
      "id": "8540",
      "name": "古郎蒙古包",
      "surface": "一帳一衛浴",
@@ -7659,6 +7589,18 @@
      "dims": [],
      "count": 1,
      "unit": "帳"
+    },
+    {
+     "id": "4857",
+     "name": "四人輕露營A",
+     "surface": "含衛浴",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "無附早餐",
+     "dims": [],
+     "count": 3,
+     "unit": "間"
     },
     {
      "id": "8498",
@@ -7683,6 +7625,64 @@
      "dims": [],
      "count": 1,
      "unit": "間"
+    },
+    {
+     "id": "4863",
+     "name": "獨立區",
+     "surface": "木棧板(附獨立衛浴)",
+     "surfaceType": "deck",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5.2M*8.3M",
+     "dims": [
+      {
+       "w": 5.2,
+       "l": 8.3
+      }
+     ],
+     "count": 1,
+     "unit": "帳"
+    },
+    {
+     "id": "8499",
+     "name": "阿木蒙古包",
+     "surface": "一帳一衛浴",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "無附早餐",
+     "dims": [],
+     "count": 1,
+     "unit": "帳"
+    },
+    {
+     "id": "6014",
+     "name": "雙人輕露營A",
+     "surface": "不含衛浴",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "無附早餐",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "4856",
+     "name": "雨棚A區(限包區3帳)",
+     "surface": "雨棚木棧板",
+     "surfaceType": "deck",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "5.2M*8.3M；另有AA包區(詳見內文)",
+     "dims": [
+      {
+       "w": 5.2,
+       "l": 8.3
+      }
+     ],
+     "count": 1,
+     "unit": "區"
     }
    ]
   },
@@ -7956,18 +7956,6 @@
      "unit": "帳"
     },
     {
-     "id": "5042",
-     "name": "雙人休憩室",
-     "surface": "套房(附早餐)",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "(獨立衛浴、風扇、寢具)",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
      "id": "5041",
      "name": "三人休憩室",
      "surface": "雅房(附早餐)",
@@ -7980,8 +7968,8 @@
      "unit": "間"
     },
     {
-     "id": "5039",
-     "name": "孝親雙人小屋",
+     "id": "5038",
+     "name": "孝親六人小屋",
      "surface": "套房(附早餐)",
      "surfaceType": "other",
      "roofed": false,
@@ -8004,8 +7992,20 @@
      "unit": "間"
     },
     {
-     "id": "5038",
-     "name": "孝親六人小屋",
+     "id": "5039",
+     "name": "孝親雙人小屋",
+     "surface": "套房(附早餐)",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "(獨立衛浴、風扇、寢具)",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "5042",
+     "name": "雙人休憩室",
      "surface": "套房(附早餐)",
      "surfaceType": "other",
      "roofed": false,
@@ -8142,23 +8142,6 @@
    "hasLayoutMap": false,
    "zones": [
     {
-     "id": "5153",
-     "name": "草皮區",
-     "surface": "草皮",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5M*8M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 8
-      }
-     ],
-     "count": 7,
-     "unit": "帳"
-    },
-    {
      "id": "5154",
      "name": "景觀區",
      "surface": "棧板草皮",
@@ -8173,6 +8156,23 @@
       }
      ],
      "count": 3,
+     "unit": "帳"
+    },
+    {
+     "id": "5153",
+     "name": "草皮區",
+     "surface": "草皮",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5M*8M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 8
+      }
+     ],
+     "count": 7,
      "unit": "帳"
     }
    ]
@@ -8284,91 +8284,6 @@
    "url": "https://www.easycamp.com.tw/Store_2462.html",
    "hasLayoutMap": true,
    "zones": [
-    {
-     "id": "5195",
-     "name": "草地A區",
-     "surface": "草皮",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "6M*8M",
-     "dims": [
-      {
-       "w": 6,
-       "l": 8
-      }
-     ],
-     "count": 5,
-     "unit": "帳"
-    },
-    {
-     "id": "5196",
-     "name": "草地B區",
-     "surface": "草皮",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "6M*8M",
-     "dims": [
-      {
-       "w": 6,
-       "l": 8
-      }
-     ],
-     "count": 2,
-     "unit": "帳"
-    },
-    {
-     "id": "5197",
-     "name": "草地C區",
-     "surface": "草皮",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "6M*8M",
-     "dims": [
-      {
-       "w": 6,
-       "l": 8
-      }
-     ],
-     "count": 8,
-     "unit": "帳"
-    },
-    {
-     "id": "5198",
-     "name": "草地D區",
-     "surface": "草皮",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "6M*8M",
-     "dims": [
-      {
-       "w": 6,
-       "l": 8
-      }
-     ],
-     "count": 6,
-     "unit": "帳"
-    },
-    {
-     "id": "5199",
-     "name": "草地E區",
-     "surface": "草皮",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "6M*8M",
-     "dims": [
-      {
-       "w": 6,
-       "l": 8
-      }
-     ],
-     "count": 3,
-     "unit": "帳"
-    },
     {
      "id": "5201",
      "name": "木屋VIP區",
@@ -8487,6 +8402,91 @@
      ],
      "count": 1,
      "unit": "區"
+    },
+    {
+     "id": "5195",
+     "name": "草地A區",
+     "surface": "草皮",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "6M*8M",
+     "dims": [
+      {
+       "w": 6,
+       "l": 8
+      }
+     ],
+     "count": 5,
+     "unit": "帳"
+    },
+    {
+     "id": "5196",
+     "name": "草地B區",
+     "surface": "草皮",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "6M*8M",
+     "dims": [
+      {
+       "w": 6,
+       "l": 8
+      }
+     ],
+     "count": 2,
+     "unit": "帳"
+    },
+    {
+     "id": "5197",
+     "name": "草地C區",
+     "surface": "草皮",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "6M*8M",
+     "dims": [
+      {
+       "w": 6,
+       "l": 8
+      }
+     ],
+     "count": 8,
+     "unit": "帳"
+    },
+    {
+     "id": "5198",
+     "name": "草地D區",
+     "surface": "草皮",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "6M*8M",
+     "dims": [
+      {
+       "w": 6,
+       "l": 8
+      }
+     ],
+     "count": 6,
+     "unit": "帳"
+    },
+    {
+     "id": "5199",
+     "name": "草地E區",
+     "surface": "草皮",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "6M*8M",
+     "dims": [
+      {
+       "w": 6,
+       "l": 8
+      }
+     ],
+     "count": 3,
+     "unit": "帳"
     }
    ]
   },
@@ -8509,23 +8509,6 @@
    "url": "https://www.easycamp.com.tw/Store_2464.html",
    "hasLayoutMap": true,
    "zones": [
-    {
-     "id": "5250",
-     "name": "TOP區",
-     "surface": "草皮",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "6M*10M",
-     "dims": [
-      {
-       "w": 6,
-       "l": 10
-      }
-     ],
-     "count": 6,
-     "unit": "帳"
-    },
     {
      "id": "5244",
      "name": "A區",
@@ -8627,6 +8610,23 @@
      ],
      "count": 4,
      "unit": "帳"
+    },
+    {
+     "id": "5250",
+     "name": "TOP區",
+     "surface": "草皮",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "6M*10M",
+     "dims": [
+      {
+       "w": 6,
+       "l": 10
+      }
+     ],
+     "count": 6,
+     "unit": "帳"
     }
    ]
   },
@@ -8651,6 +8651,78 @@
    "url": "https://www.easycamp.com.tw/Store_2472.html",
    "hasLayoutMap": true,
    "zones": [
+    {
+     "id": "5295",
+     "name": "201(兩人房)3F",
+     "surface": "雅房",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "5296",
+     "name": "202(三人房)2F",
+     "surface": "雅房",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "5297",
+     "name": "203(四人房)2F",
+     "surface": "雅房",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "5299",
+     "name": "204(六人房)2F",
+     "surface": "和室雅房",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "5300",
+     "name": "205(六人房)2F",
+     "surface": "套房含衛浴",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "5298",
+     "name": "206(四人房)1F",
+     "surface": "雅房",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
     {
      "id": "5293",
      "name": "A區(雨棚)",
@@ -8721,78 +8793,6 @@
      ],
      "count": 8,
      "unit": "帳"
-    },
-    {
-     "id": "5295",
-     "name": "201(兩人房)3F",
-     "surface": "雅房",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "5296",
-     "name": "202(三人房)2F",
-     "surface": "雅房",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "5297",
-     "name": "203(四人房)2F",
-     "surface": "雅房",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "5298",
-     "name": "206(四人房)1F",
-     "surface": "雅房",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "5299",
-     "name": "204(六人房)2F",
-     "surface": "和室雅房",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "5300",
-     "name": "205(六人房)2F",
-     "surface": "套房含衛浴",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
     }
    ]
   },
@@ -9312,6 +9312,42 @@
    "hasLayoutMap": true,
    "zones": [
     {
+     "id": "5958",
+     "name": "四人杉林輕露營",
+     "surface": "輕露營免搭帳",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "請參閱商品說明",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "5628",
+     "name": "四人輕露營",
+     "surface": "輕露營免搭帳",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "請參閱商品說明",
+     "dims": [],
+     "count": 4,
+     "unit": "間"
+    },
+    {
+     "id": "7415",
+     "name": "團聚輕露營",
+     "surface": "輕露營免搭帳",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "請參閱商品說明",
+     "dims": [],
+     "count": 1,
+     "unit": "棟"
+    },
+    {
      "id": "5627",
      "name": "星空A區(2帳包區)",
      "surface": "草皮",
@@ -9467,42 +9503,6 @@
      ],
      "count": 1,
      "unit": "區"
-    },
-    {
-     "id": "5628",
-     "name": "四人輕露營",
-     "surface": "輕露營免搭帳",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "請參閱商品說明",
-     "dims": [],
-     "count": 4,
-     "unit": "間"
-    },
-    {
-     "id": "5958",
-     "name": "四人杉林輕露營",
-     "surface": "輕露營免搭帳",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "請參閱商品說明",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "7415",
-     "name": "團聚輕露營",
-     "surface": "輕露營免搭帳",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "請參閱商品說明",
-     "dims": [],
-     "count": 1,
-     "unit": "棟"
     }
    ]
   },
@@ -9592,47 +9592,6 @@
      "unit": "帳"
     },
     {
-     "id": "5880",
-     "name": "雨棚區",
-     "surface": "碎石",
-     "surfaceType": "gravel",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "6M*7M",
-     "dims": [
-      {
-       "w": 6,
-       "l": 7
-      }
-     ],
-     "count": 2,
-     "unit": "帳"
-    },
-    {
-     "id": "5883",
-     "name": "雙人露營屋",
-     "surface": "固定式免搭帳",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "詳請見商品資訊",
-     "dims": [],
-     "count": 3,
-     "unit": "套"
-    },
-    {
-     "id": "6137",
-     "name": "家庭露營屋(廣場區)",
-     "surface": "固定式免搭帳",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "詳請見商品資訊",
-     "dims": [],
-     "count": 3,
-     "unit": "套"
-    },
-    {
      "id": "6138",
      "name": "家庭露營屋(B區)",
      "surface": "固定式免搭帳",
@@ -9667,6 +9626,47 @@
      "dims": [],
      "count": 4,
      "unit": "套"
+    },
+    {
+     "id": "6137",
+     "name": "家庭露營屋(廣場區)",
+     "surface": "固定式免搭帳",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "詳請見商品資訊",
+     "dims": [],
+     "count": 3,
+     "unit": "套"
+    },
+    {
+     "id": "5883",
+     "name": "雙人露營屋",
+     "surface": "固定式免搭帳",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "詳請見商品資訊",
+     "dims": [],
+     "count": 3,
+     "unit": "套"
+    },
+    {
+     "id": "5880",
+     "name": "雨棚區",
+     "surface": "碎石",
+     "surfaceType": "gravel",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "6M*7M",
+     "dims": [
+      {
+       "w": 6,
+       "l": 7
+      }
+     ],
+     "count": 2,
+     "unit": "帳"
     }
    ]
   },
@@ -9914,36 +9914,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "8891",
-     "name": "輕露營三角屋",
-     "surface": "共用衛浴",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "寢具自備",
-     "dims": [],
-     "count": 4,
-     "unit": "間"
-    },
-    {
-     "id": "6286",
-     "name": "雨棚B區",
-     "surface": "雨棚碎石",
-     "surfaceType": "gravel",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "5M*6M(高3M)",
-     "dims": [
-      {
-       "w": 5,
-       "l": 6,
-       "h": 3
-      }
-     ],
-     "count": 4,
-     "unit": "帳"
-    },
-    {
      "id": "6157",
      "name": "碎石草皮B包區(2帳)",
      "surface": "草皮混碎石",
@@ -9978,24 +9948,6 @@
      "unit": "區"
     },
     {
-     "id": "6155",
-     "name": "雨棚D區",
-     "surface": "草皮混碎石",
-     "surfaceType": "mixed",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "4.6M*6M(高3M)",
-     "dims": [
-      {
-       "w": 4.6,
-       "l": 6,
-       "h": 3
-      }
-     ],
-     "count": 6,
-     "unit": "帳"
-    },
-    {
      "id": "6154",
      "name": "碎石草皮E區",
      "surface": "草皮混碎石",
@@ -10010,6 +9962,36 @@
       }
      ],
      "count": 5,
+     "unit": "帳"
+    },
+    {
+     "id": "8891",
+     "name": "輕露營三角屋",
+     "surface": "共用衛浴",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "寢具自備",
+     "dims": [],
+     "count": 4,
+     "unit": "間"
+    },
+    {
+     "id": "6286",
+     "name": "雨棚B區",
+     "surface": "雨棚碎石",
+     "surfaceType": "gravel",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "5M*6M(高3M)",
+     "dims": [
+      {
+       "w": 5,
+       "l": 6,
+       "h": 3
+      }
+     ],
+     "count": 4,
      "unit": "帳"
     },
     {
@@ -10028,6 +10010,24 @@
       }
      ],
      "count": 8,
+     "unit": "帳"
+    },
+    {
+     "id": "6155",
+     "name": "雨棚D區",
+     "surface": "草皮混碎石",
+     "surfaceType": "mixed",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "4.6M*6M(高3M)",
+     "dims": [
+      {
+       "w": 4.6,
+       "l": 6,
+       "h": 3
+      }
+     ],
+     "count": 6,
      "unit": "帳"
     }
    ]
@@ -10185,10 +10185,10 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "6291",
-     "name": "藍柏包區(2帳)",
-     "surface": "水泥地磚",
-     "surfaceType": "concrete",
+     "id": "6289",
+     "name": "春梅包區(4帳)",
+     "surface": "泥土地",
+     "surfaceType": "other",
      "roofed": false,
      "kind": "pitch",
      "sizeRaw": "5M*6M/帳",
@@ -10219,10 +10219,10 @@
      "unit": "區"
     },
     {
-     "id": "6289",
-     "name": "春梅包區(4帳)",
-     "surface": "泥土地",
-     "surfaceType": "other",
+     "id": "6291",
+     "name": "藍柏包區(2帳)",
+     "surface": "水泥地磚",
+     "surfaceType": "concrete",
      "roofed": false,
      "kind": "pitch",
      "sizeRaw": "5M*6M/帳",
@@ -10271,23 +10271,6 @@
      "unit": "帳"
     },
     {
-     "id": "6429",
-     "name": "第二區",
-     "surface": "草皮混碎石",
-     "surfaceType": "mixed",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5M*7M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 7
-      }
-     ],
-     "count": 4,
-     "unit": "帳"
-    },
-    {
      "id": "6428",
      "name": "第三區",
      "surface": "草皮混碎石",
@@ -10305,8 +10288,8 @@
      "unit": "帳"
     },
     {
-     "id": "6427",
-     "name": "第四區",
+     "id": "6429",
+     "name": "第二區",
      "surface": "草皮混碎石",
      "surfaceType": "mixed",
      "roofed": false,
@@ -10354,6 +10337,23 @@
      ],
      "count": 6,
      "unit": "帳"
+    },
+    {
+     "id": "6427",
+     "name": "第四區",
+     "surface": "草皮混碎石",
+     "surfaceType": "mixed",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5M*7M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 7
+      }
+     ],
+     "count": 4,
+     "unit": "帳"
     }
    ]
   },
@@ -10376,23 +10376,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "6505",
-     "name": "碎石G區",
-     "surface": "碎石",
-     "surfaceType": "gravel",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5Mx7M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 7
-      }
-     ],
-     "count": 6,
-     "unit": "帳"
-    },
-    {
      "id": "6504",
      "name": "碎石F區",
      "surface": "碎石",
@@ -10407,6 +10390,23 @@
       }
      ],
      "count": 4,
+     "unit": "帳"
+    },
+    {
+     "id": "6505",
+     "name": "碎石G區",
+     "surface": "碎石",
+     "surfaceType": "gravel",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5Mx7M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 7
+      }
+     ],
+     "count": 6,
      "unit": "帳"
     }
    ]
@@ -10508,23 +10508,6 @@
      "unit": "帳"
     },
     {
-     "id": "6764",
-     "name": "落羽松區",
-     "surface": "碎石",
-     "surfaceType": "gravel",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5M*10M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 10
-      }
-     ],
-     "count": 10,
-     "unit": "帳"
-    },
-    {
      "id": "6765",
      "name": "小森林輕露營(免裝備)",
      "surface": "四人免裝備",
@@ -10544,6 +10527,23 @@
       }
      ],
      "count": 1,
+     "unit": "帳"
+    },
+    {
+     "id": "6764",
+     "name": "落羽松區",
+     "surface": "碎石",
+     "surfaceType": "gravel",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5M*10M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 10
+      }
+     ],
+     "count": 10,
      "unit": "帳"
     }
    ]
@@ -10752,6 +10752,18 @@
      "unit": "帳"
     },
     {
+     "id": "7508",
+     "name": "兩人露營屋F(含衛浴)",
+     "surface": "",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "附床墊、床包/枕/被、冷氣、桌椅",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
      "id": "7506",
      "name": "四人露營屋AB(含衛浴)",
      "surface": "",
@@ -10773,18 +10785,6 @@
      "sizeRaw": "附床墊、床包/枕/被、冷氣、桌椅",
      "dims": [],
      "count": 3,
-     "unit": "間"
-    },
-    {
-     "id": "7508",
-     "name": "兩人露營屋F(含衛浴)",
-     "surface": "",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "附床墊、床包/枕/被、冷氣、桌椅",
-     "dims": [],
-     "count": 1,
      "unit": "間"
     }
    ]
@@ -10846,25 +10846,6 @@
      "unit": "帳"
     },
     {
-     "id": "7035",
-     "name": "D包區(2帳)",
-     "surface": "雨棚水泥",
-     "surfaceType": "concrete",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "總尺寸18Mx6M",
-     "dims": [
-      {
-       "w": 6,
-       "l": 18,
-       "label": "全區",
-       "whole": true
-      }
-     ],
-     "count": 2,
-     "unit": "帳"
-    },
-    {
      "id": "7036",
      "name": "C1-2人屋(寢具需自備)",
      "surface": "附衛浴",
@@ -10899,6 +10880,25 @@
      "dims": [],
      "count": 1,
      "unit": "間"
+    },
+    {
+     "id": "7035",
+     "name": "D包區(2帳)",
+     "surface": "雨棚水泥",
+     "surfaceType": "concrete",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "總尺寸18Mx6M",
+     "dims": [
+      {
+       "w": 6,
+       "l": 18,
+       "label": "全區",
+       "whole": true
+      }
+     ],
+     "count": 2,
+     "unit": "帳"
     }
    ]
   },
@@ -10918,34 +10918,6 @@
    "url": "https://www.easycamp.com.tw/Store_2546.html",
    "hasLayoutMap": true,
    "zones": [
-    {
-     "id": "6932",
-     "name": "楓樹區",
-     "surface": "碎石草皮",
-     "surfaceType": "mixed",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "6Mx8M(帳篷位置:6Mx6M、總尺寸:12/18Mx22",
-     "dims": [
-      {
-       "w": 6,
-       "l": 8
-      },
-      {
-       "w": 6,
-       "l": 6,
-       "label": "帳篷位置"
-      },
-      {
-       "w": 12,
-       "l": 22,
-       "label": "全區",
-       "whole": true
-      }
-     ],
-     "count": 5,
-     "unit": "帳"
-    },
     {
      "id": "6933",
      "name": "松柏區",
@@ -10972,6 +10944,34 @@
       }
      ],
      "count": 2,
+     "unit": "帳"
+    },
+    {
+     "id": "6932",
+     "name": "楓樹區",
+     "surface": "碎石草皮",
+     "surfaceType": "mixed",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "6Mx8M(帳篷位置:6Mx6M、總尺寸:12/18Mx22",
+     "dims": [
+      {
+       "w": 6,
+       "l": 8
+      },
+      {
+       "w": 6,
+       "l": 6,
+       "label": "帳篷位置"
+      },
+      {
+       "w": 12,
+       "l": 22,
+       "label": "全區",
+       "whole": true
+      }
+     ],
+     "count": 5,
      "unit": "帳"
     },
     {
@@ -11219,6 +11219,30 @@
    "hasLayoutMap": true,
    "zones": [
     {
+     "id": "7144",
+     "name": "合掌屋(恕不加人)",
+     "surface": "附有衛浴(請參閱商品說明)",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 4,
+     "unit": "間"
+    },
+    {
+     "id": "6962",
+     "name": "哈比屋(2大2小)",
+     "surface": "免裝備(要自備枕.被)",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 3,
+     "unit": "帳"
+    },
+    {
      "id": "7007",
      "name": "太陽玻璃屋",
      "surface": "附衛浴(請參閱商品說明)",
@@ -11243,59 +11267,6 @@
      "unit": "間"
     },
     {
-     "id": "6964",
-     "name": "月亮玻璃屋",
-     "surface": "附衛浴(請參閱商品說明)",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "7144",
-     "name": "合掌屋(恕不加人)",
-     "surface": "附有衛浴(請參閱商品說明)",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 4,
-     "unit": "間"
-    },
-    {
-     "id": "6957",
-     "name": "絢麗景觀區(雨棚)",
-     "surface": "雨棚+水泥",
-     "surfaceType": "concrete",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "4Mx5.8M",
-     "dims": [
-      {
-       "w": 4,
-       "l": 5.8
-      }
-     ],
-     "count": 10,
-     "unit": "帳"
-    },
-    {
-     "id": "6962",
-     "name": "哈比屋(2大2小)",
-     "surface": "免裝備(要自備枕.被)",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 3,
-     "unit": "帳"
-    },
-    {
      "id": "6959",
      "name": "星月A區(雨棚)",
      "surface": "(雨棚+木棧4.2)+碎石草皮",
@@ -11310,18 +11281,6 @@
       }
      ],
      "count": 8,
-     "unit": "帳"
-    },
-    {
-     "id": "6963",
-     "name": "浪漫屋(2大2小)",
-     "surface": "免裝備(要自備枕.被)",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 2,
      "unit": "帳"
     },
     {
@@ -11376,23 +11335,6 @@
      "unit": "帳"
     },
     {
-     "id": "8827",
-     "name": "星空區第二階",
-     "surface": "草皮(旁有觀景台)",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5.5M*7.5M",
-     "dims": [
-      {
-       "w": 5.5,
-       "l": 7.5
-      }
-     ],
-     "count": 1,
-     "unit": "帳"
-    },
-    {
      "id": "8828",
      "name": "星空區第三階",
      "surface": "草皮(旁有觀景台)",
@@ -11410,6 +11352,35 @@
      "unit": "帳"
     },
     {
+     "id": "8827",
+     "name": "星空區第二階",
+     "surface": "草皮(旁有觀景台)",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5.5M*7.5M",
+     "dims": [
+      {
+       "w": 5.5,
+       "l": 7.5
+      }
+     ],
+     "count": 1,
+     "unit": "帳"
+    },
+    {
+     "id": "6964",
+     "name": "月亮玻璃屋",
+     "surface": "附衛浴(請參閱商品說明)",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
      "id": "8829",
      "name": "森林區",
      "surface": "草皮",
@@ -11424,6 +11395,35 @@
       }
      ],
      "count": 4,
+     "unit": "帳"
+    },
+    {
+     "id": "6963",
+     "name": "浪漫屋(2大2小)",
+     "surface": "免裝備(要自備枕.被)",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 2,
+     "unit": "帳"
+    },
+    {
+     "id": "6957",
+     "name": "絢麗景觀區(雨棚)",
+     "surface": "雨棚+水泥",
+     "surfaceType": "concrete",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "4Mx5.8M",
+     "dims": [
+      {
+       "w": 4,
+       "l": 5.8
+      }
+     ],
+     "count": 10,
      "unit": "帳"
     }
    ]
@@ -11498,6 +11498,18 @@
    "hasLayoutMap": true,
    "zones": [
     {
+     "id": "7204",
+     "name": "4人輕露營(禁菸)",
+     "surface": "含衛浴",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 3,
+     "unit": "間"
+    },
+    {
      "id": "7093",
      "name": "A包區(可搭3帳)",
      "surface": "草皮",
@@ -11530,18 +11542,6 @@
      ],
      "count": 1,
      "unit": "區"
-    },
-    {
-     "id": "7204",
-     "name": "4人輕露營(禁菸)",
-     "surface": "含衛浴",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 3,
-     "unit": "間"
     }
    ]
   },
@@ -11721,18 +11721,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "7096",
-     "name": "頂上狩獵帳(禁煙/寵物)",
-     "surface": "固定式帳篷",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "裝備於營地需知記載",
-     "dims": [],
-     "count": 5,
-     "unit": "帳"
-    },
-    {
      "id": "7097",
      "name": "劇場狩獵帳(禁煙/寵物)",
      "surface": "固定式帳篷",
@@ -11742,6 +11730,18 @@
      "sizeRaw": "裝備於營地需知記載",
      "dims": [],
      "count": 3,
+     "unit": "帳"
+    },
+    {
+     "id": "7096",
+     "name": "頂上狩獵帳(禁煙/寵物)",
+     "surface": "固定式帳篷",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "裝備於營地需知記載",
+     "dims": [],
+     "count": 5,
      "unit": "帳"
     }
    ]
@@ -12084,29 +12084,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "7223",
-     "name": "景觀區(上下二層)",
-     "surface": "上棧板+下雨棚",
-     "surfaceType": "deck",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "上層6*6M+下層3*6M",
-     "dims": [
-      {
-       "w": 6,
-       "l": 6,
-       "label": "上層"
-      },
-      {
-       "w": 3,
-       "l": 6,
-       "label": "下層"
-      }
-     ],
-     "count": 1,
-     "unit": "帳"
-    },
-    {
      "id": "7225",
      "name": "E區雨棚",
      "surface": "雨棚水泥",
@@ -12143,6 +12120,29 @@
       }
      ],
      "count": 5,
+     "unit": "帳"
+    },
+    {
+     "id": "7223",
+     "name": "景觀區(上下二層)",
+     "surface": "上棧板+下雨棚",
+     "surfaceType": "deck",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "上層6*6M+下層3*6M",
+     "dims": [
+      {
+       "w": 6,
+       "l": 6,
+       "label": "上層"
+      },
+      {
+       "w": 3,
+       "l": 6,
+       "label": "下層"
+      }
+     ],
+     "count": 1,
      "unit": "帳"
     }
    ]
@@ -12539,18 +12539,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "7775",
-     "name": "景觀狩獵(禁煙/寵物)",
-     "surface": "固定式帳篷",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "請參閱商品說明",
-     "dims": [],
-     "count": 1,
-     "unit": "帳"
-    },
-    {
      "id": "7774",
      "name": "A區狩獵(禁煙/寵物)",
      "surface": "固定式帳篷",
@@ -12573,6 +12561,18 @@
      "dims": [],
      "count": 5,
      "unit": "帳"
+    },
+    {
+     "id": "7775",
+     "name": "景觀狩獵(禁煙/寵物)",
+     "surface": "固定式帳篷",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "請參閱商品說明",
+     "dims": [],
+     "count": 1,
+     "unit": "帳"
     }
    ]
   },
@@ -12592,8 +12592,8 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "7585",
-     "name": "雨豆樹區",
+     "id": "7583",
+     "name": "流蘇區",
      "surface": "草皮",
      "surfaceType": "grass",
      "roofed": false,
@@ -12626,8 +12626,8 @@
      "unit": "帳"
     },
     {
-     "id": "7583",
-     "name": "流蘇區",
+     "id": "7585",
+     "name": "雨豆樹區",
      "surface": "草皮",
      "surfaceType": "grass",
      "roofed": false,
@@ -12875,6 +12875,40 @@
    "hasLayoutMap": true,
    "zones": [
     {
+     "id": "7621",
+     "name": "五葉松包區(可搭2帳)",
+     "surface": "碎石草皮",
+     "surfaceType": "mixed",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "4M*6M(每營位)",
+     "dims": [
+      {
+       "w": 4,
+       "l": 6
+      }
+     ],
+     "count": 1,
+     "unit": "區"
+    },
+    {
+     "id": "7955",
+     "name": "石階區",
+     "surface": "碎石草皮",
+     "surfaceType": "mixed",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "4M*6M",
+     "dims": [
+      {
+       "w": 4,
+       "l": 6
+      }
+     ],
+     "count": 1,
+     "unit": "帳"
+    },
+    {
      "id": "7618",
      "name": "草皮A區",
      "surface": "草皮",
@@ -12907,40 +12941,6 @@
      ],
      "count": 4,
      "unit": "帳"
-    },
-    {
-     "id": "7955",
-     "name": "石階區",
-     "surface": "碎石草皮",
-     "surfaceType": "mixed",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "4M*6M",
-     "dims": [
-      {
-       "w": 4,
-       "l": 6
-      }
-     ],
-     "count": 1,
-     "unit": "帳"
-    },
-    {
-     "id": "7621",
-     "name": "五葉松包區(可搭2帳)",
-     "surface": "碎石草皮",
-     "surfaceType": "mixed",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "4M*6M(每營位)",
-     "dims": [
-      {
-       "w": 4,
-       "l": 6
-      }
-     ],
-     "count": 1,
-     "unit": "區"
     }
    ]
   },
@@ -12965,23 +12965,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "7633",
-     "name": "A區",
-     "surface": "碎石",
-     "surfaceType": "gravel",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5M*6.5M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 6.5
-      }
-     ],
-     "count": 5,
-     "unit": "帳"
-    },
-    {
      "id": "7634",
      "name": "AA區",
      "surface": "碎石",
@@ -12996,6 +12979,23 @@
       }
      ],
      "count": 2,
+     "unit": "帳"
+    },
+    {
+     "id": "7633",
+     "name": "A區",
+     "surface": "碎石",
+     "surfaceType": "gravel",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5M*6.5M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 6.5
+      }
+     ],
+     "count": 5,
      "unit": "帳"
     },
     {
@@ -13295,6 +13295,18 @@
      "unit": "區"
     },
     {
+     "id": "7847",
+     "name": "夜景平台包區(可搭5帳)",
+     "surface": "木棧板",
+     "surfaceType": "deck",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "詳見商品圖",
+     "dims": [],
+     "count": 1,
+     "unit": "區"
+    },
+    {
      "id": "8489",
      "name": "山A1包區(可搭3帳)",
      "surface": "草皮碎石",
@@ -13311,18 +13323,6 @@
      "name": "山A2包區(可搭3帳)",
      "surface": "草皮碎石",
      "surfaceType": "mixed",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "詳見商品圖",
-     "dims": [],
-     "count": 1,
-     "unit": "區"
-    },
-    {
-     "id": "7847",
-     "name": "夜景平台包區(可搭5帳)",
-     "surface": "木棧板",
-     "surfaceType": "deck",
      "roofed": false,
      "kind": "pitch",
      "sizeRaw": "詳見商品圖",
@@ -13363,23 +13363,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "8049",
-     "name": "A特區",
-     "surface": "木棧板",
-     "surfaceType": "deck",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "6.5Mx12M",
-     "dims": [
-      {
-       "w": 6.5,
-       "l": 12
-      }
-     ],
-     "count": 2,
-     "unit": "帳"
-    },
-    {
      "id": "7882",
      "name": "A1包區(2帳)",
      "surface": "草皮混碎石",
@@ -13416,23 +13399,21 @@
      "unit": "帳"
     },
     {
-     "id": "8428",
-     "name": "B特包區(3帳)",
-     "surface": "草皮混碎石",
-     "surfaceType": "mixed",
+     "id": "8049",
+     "name": "A特區",
+     "surface": "木棧板",
+     "surfaceType": "deck",
      "roofed": false,
      "kind": "pitch",
-     "sizeRaw": "總11M*21M",
+     "sizeRaw": "6.5Mx12M",
      "dims": [
       {
-       "w": 11,
-       "l": 21,
-       "label": "全區",
-       "whole": true
+       "w": 6.5,
+       "l": 12
       }
      ],
-     "count": 1,
-     "unit": "區"
+     "count": 2,
+     "unit": "帳"
     },
     {
      "id": "7878",
@@ -13452,21 +13433,23 @@
      "unit": "帳"
     },
     {
-     "id": "8429",
-     "name": "C特區",
+     "id": "8428",
+     "name": "B特包區(3帳)",
      "surface": "草皮混碎石",
      "surfaceType": "mixed",
      "roofed": false,
      "kind": "pitch",
-     "sizeRaw": "6Mx12M",
+     "sizeRaw": "總11M*21M",
      "dims": [
       {
-       "w": 6,
-       "l": 12
+       "w": 11,
+       "l": 21,
+       "label": "全區",
+       "whole": true
       }
      ],
-     "count": 2,
-     "unit": "帳"
+     "count": 1,
+     "unit": "區"
     },
     {
      "id": "7876",
@@ -13499,6 +13482,23 @@
       {
        "w": 7,
        "l": 9
+      }
+     ],
+     "count": 2,
+     "unit": "帳"
+    },
+    {
+     "id": "8429",
+     "name": "C特區",
+     "surface": "草皮混碎石",
+     "surfaceType": "mixed",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "6Mx12M",
+     "dims": [
+      {
+       "w": 6,
+       "l": 12
       }
      ],
      "count": 2,
@@ -13596,42 +13596,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "7987",
-     "name": "D區(雨棚水泥)",
-     "surface": "雨棚水泥",
-     "surfaceType": "concrete",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "3.6M*3.6M*2.8H(高)",
-     "dims": [
-      {
-       "w": 3.6,
-       "l": 3.6,
-       "h": 2.8
-      }
-     ],
-     "count": 3,
-     "unit": "帳"
-    },
-    {
-     "id": "7989",
-     "name": "F區(雨棚水泥)",
-     "surface": "雨棚水泥",
-     "surfaceType": "concrete",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "5M*4M*2.8H(高)",
-     "dims": [
-      {
-       "w": 4,
-       "l": 5,
-       "h": 2.8
-      }
-     ],
-     "count": 3,
-     "unit": "帳"
-    },
-    {
      "id": "7984",
      "name": "A區(雨棚水泥)",
      "surface": "雨棚水泥",
@@ -13686,6 +13650,24 @@
      "unit": "帳"
     },
     {
+     "id": "7987",
+     "name": "D區(雨棚水泥)",
+     "surface": "雨棚水泥",
+     "surfaceType": "concrete",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "3.6M*3.6M*2.8H(高)",
+     "dims": [
+      {
+       "w": 3.6,
+       "l": 3.6,
+       "h": 2.8
+      }
+     ],
+     "count": 3,
+     "unit": "帳"
+    },
+    {
      "id": "7988",
      "name": "E區(雨棚水泥)",
      "surface": "雨棚水泥",
@@ -13701,6 +13683,24 @@
       }
      ],
      "count": 4,
+     "unit": "帳"
+    },
+    {
+     "id": "7989",
+     "name": "F區(雨棚水泥)",
+     "surface": "雨棚水泥",
+     "surfaceType": "concrete",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "5M*4M*2.8H(高)",
+     "dims": [
+      {
+       "w": 4,
+       "l": 5,
+       "h": 2.8
+      }
+     ],
+     "count": 3,
      "unit": "帳"
     }
    ]
@@ -13723,23 +13723,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "8019",
-     "name": "馬告區",
-     "surface": "碎石",
-     "surfaceType": "gravel",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5M*7M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 7
-      }
-     ],
-     "count": 12,
-     "unit": "帳"
-    },
-    {
      "id": "8020",
      "name": "星空區",
      "surface": "碎石",
@@ -13755,6 +13738,23 @@
      ],
      "count": 10,
      "unit": "帳"
+    },
+    {
+     "id": "8022",
+     "name": "李子區(包區可搭2帳)",
+     "surface": "碎石",
+     "surfaceType": "gravel",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5M*7M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 7
+      }
+     ],
+     "count": 1,
+     "unit": "區"
     },
     {
      "id": "8021",
@@ -13774,8 +13774,8 @@
      "unit": "區"
     },
     {
-     "id": "8022",
-     "name": "李子區(包區可搭2帳)",
+     "id": "8019",
+     "name": "馬告區",
      "surface": "碎石",
      "surfaceType": "gravel",
      "roofed": false,
@@ -13787,8 +13787,8 @@
        "l": 7
       }
      ],
-     "count": 1,
-     "unit": "區"
+     "count": 12,
+     "unit": "帳"
     },
     {
      "id": "8023",
@@ -13829,18 +13829,6 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "8062",
-     "name": "四人星空帳",
-     "surface": "固定式帳棚 (無衛浴)",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "詳見商品圖",
-     "dims": [],
-     "count": 10,
-     "unit": "間"
-    },
-    {
      "id": "8063",
      "name": "兩人輕露營",
      "surface": "有衛浴",
@@ -13850,6 +13838,30 @@
      "sizeRaw": "詳見商品圖",
      "dims": [],
      "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "8066",
+     "name": "八人輕露營",
+     "surface": "有衛浴",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "詳見商品圖",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "8062",
+     "name": "四人星空帳",
+     "surface": "固定式帳棚 (無衛浴)",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "詳見商品圖",
+     "dims": [],
+     "count": 10,
      "unit": "間"
     },
     {
@@ -13867,18 +13879,6 @@
     {
      "id": "8065",
      "name": "四人輕露營(三)",
-     "surface": "有衛浴",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "詳見商品圖",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "8066",
-     "name": "八人輕露營",
      "surface": "有衛浴",
      "surfaceType": "other",
      "roofed": false,
@@ -13910,6 +13910,18 @@
    "hasLayoutMap": true,
    "zones": [
     {
+     "id": "8681",
+     "name": "4人合掌屋(限2間包區)",
+     "surface": "免裝備露營",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "有衛浴",
+     "dims": [],
+     "count": 1,
+     "unit": "帳"
+    },
+    {
      "id": "8293",
      "name": "太空艙(2人)",
      "surface": "免裝備露營",
@@ -13922,15 +13934,15 @@
      "unit": "台"
     },
     {
-     "id": "8083",
-     "name": "橡木桶(2人)",
+     "id": "8834",
+     "name": "山川屋(4人)",
      "surface": "免裝備露營",
      "surfaceType": "other",
      "roofed": false,
      "kind": "furnished",
      "sizeRaw": "有衛浴",
      "dims": [],
-     "count": 6,
+     "count": 3,
      "unit": "間"
     },
     {
@@ -13946,27 +13958,15 @@
      "unit": "間"
     },
     {
-     "id": "8681",
-     "name": "4人合掌屋(限2間包區)",
+     "id": "8083",
+     "name": "橡木桶(2人)",
      "surface": "免裝備露營",
      "surfaceType": "other",
      "roofed": false,
      "kind": "furnished",
      "sizeRaw": "有衛浴",
      "dims": [],
-     "count": 1,
-     "unit": "帳"
-    },
-    {
-     "id": "8834",
-     "name": "山川屋(4人)",
-     "surface": "免裝備露營",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "有衛浴",
-     "dims": [],
-     "count": 3,
+     "count": 6,
      "unit": "間"
     }
    ]
@@ -14062,41 +14062,20 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "8330",
-     "name": "紅櫻區(4帳包區)",
-     "surface": "草皮",
-     "surfaceType": "grass",
+     "id": "8338",
+     "name": "S區",
+     "surface": "草皮混碎石",
+     "surfaceType": "mixed",
      "roofed": false,
      "kind": "pitch",
-     "sizeRaw": "總25M*10M",
+     "sizeRaw": "5M*10M",
      "dims": [
       {
-       "w": 10,
-       "l": 25,
-       "label": "全區",
-       "whole": true
+       "w": 5,
+       "l": 10
       }
      ],
-     "count": 4,
-     "unit": "帳"
-    },
-    {
-     "id": "8331",
-     "name": "藍天區(4帳包區)",
-     "surface": "草皮",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "總25M*10M",
-     "dims": [
-      {
-       "w": 10,
-       "l": 25,
-       "label": "全區",
-       "whole": true
-      }
-     ],
-     "count": 4,
+     "count": 3,
      "unit": "帳"
     },
     {
@@ -14119,6 +14098,25 @@
      "unit": "帳"
     },
     {
+     "id": "8330",
+     "name": "紅櫻區(4帳包區)",
+     "surface": "草皮",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "總25M*10M",
+     "dims": [
+      {
+       "w": 10,
+       "l": 25,
+       "label": "全區",
+       "whole": true
+      }
+     ],
+     "count": 4,
+     "unit": "帳"
+    },
+    {
      "id": "8894",
      "name": "紫藤區(3帳包區)",
      "surface": "草皮",
@@ -14138,39 +14136,22 @@
      "unit": "帳"
     },
     {
-     "id": "8333",
-     "name": "黃金區(3帳包區)",
+     "id": "8331",
+     "name": "藍天區(4帳包區)",
      "surface": "草皮",
      "surfaceType": "grass",
      "roofed": false,
      "kind": "pitch",
-     "sizeRaw": "總20M*10M",
+     "sizeRaw": "總25M*10M",
      "dims": [
       {
        "w": 10,
-       "l": 20,
+       "l": 25,
        "label": "全區",
        "whole": true
       }
      ],
-     "count": 3,
-     "unit": "帳"
-    },
-    {
-     "id": "8338",
-     "name": "S區",
-     "surface": "草皮混碎石",
-     "surfaceType": "mixed",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5M*10M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 10
-      }
-     ],
-     "count": 3,
+     "count": 4,
      "unit": "帳"
     },
     {
@@ -14196,6 +14177,25 @@
      "dims": [],
      "count": 2,
      "unit": "台"
+    },
+    {
+     "id": "8333",
+     "name": "黃金區(3帳包區)",
+     "surface": "草皮",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "總20M*10M",
+     "dims": [
+      {
+       "w": 10,
+       "l": 20,
+       "label": "全區",
+       "whole": true
+      }
+     ],
+     "count": 3,
+     "unit": "帳"
     }
    ]
   },
@@ -14219,32 +14219,8 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "8359",
-     "name": "景觀2人輕露營(含衛浴)",
-     "surface": "附早餐",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "8360",
-     "name": "牧禪2人輕露營(含衛浴)",
-     "surface": "附早餐",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "8361",
-     "name": "相遇森林2人輕露營(含衛浴)",
+     "id": "8369",
+     "name": "太空艙4人輕露營(含衛浴)",
      "surface": "附早餐/冷氣",
      "surfaceType": "other",
      "roofed": false,
@@ -14255,32 +14231,8 @@
      "unit": "間"
     },
     {
-     "id": "8362",
-     "name": "雙魚座4人輕露營(含衛浴)",
-     "surface": "附早餐",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "8363",
-     "name": "玻璃屋4人輕露營(含衛浴)",
-     "surface": "附早餐",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 2,
-     "unit": "間"
-    },
-    {
-     "id": "8364",
-     "name": "禪風觀星4人輕露營(含衛浴)",
+     "id": "8359",
+     "name": "景觀2人輕露營(含衛浴)",
      "surface": "附早餐",
      "surfaceType": "other",
      "roofed": false,
@@ -14303,8 +14255,68 @@
      "unit": "間"
     },
     {
+     "id": "8360",
+     "name": "牧禪2人輕露營(含衛浴)",
+     "surface": "附早餐",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
      "id": "8368",
      "name": "狩獵帳4人帳篷(含衛浴)",
+     "surface": "附早餐",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "8363",
+     "name": "玻璃屋4人輕露營(含衛浴)",
+     "surface": "附早餐",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 2,
+     "unit": "間"
+    },
+    {
+     "id": "8361",
+     "name": "相遇森林2人輕露營(含衛浴)",
+     "surface": "附早餐/冷氣",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "8364",
+     "name": "禪風觀星4人輕露營(含衛浴)",
+     "surface": "附早餐",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "8371",
+     "name": "總統玻璃屋8人輕露營(含衛浴)",
      "surface": "附早餐",
      "surfaceType": "other",
      "roofed": false,
@@ -14327,20 +14339,8 @@
      "unit": "間"
     },
     {
-     "id": "8369",
-     "name": "太空艙4人輕露營(含衛浴)",
-     "surface": "附早餐/冷氣",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
-    },
-    {
-     "id": "8371",
-     "name": "總統玻璃屋8人輕露營(含衛浴)",
+     "id": "8362",
+     "name": "雙魚座4人輕露營(含衛浴)",
      "surface": "附早餐",
      "surfaceType": "other",
      "roofed": false,
@@ -14372,6 +14372,18 @@
    "hasLayoutMap": true,
    "zones": [
     {
+     "id": "8376",
+     "name": "帝王VIP區(禁煙/禁寵、限4人)",
+     "surface": "固定式帳篷",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 2,
+     "unit": "帳"
+    },
+    {
      "id": "8374",
      "name": "帝王團露區(禁煙/禁寵、限4人)",
      "surface": "固定式帳篷",
@@ -14384,44 +14396,8 @@
      "unit": "帳"
     },
     {
-     "id": "8375",
-     "name": "狩獵梯田區(禁煙/禁寵、限4人)",
-     "surface": "固定式帳篷",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 4,
-     "unit": "帳"
-    },
-    {
-     "id": "8863",
-     "name": "狩獵家庭包區(2帳)(禁煙/禁寵、限4人)",
-     "surface": "固定式帳篷",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 1,
-     "unit": "區"
-    },
-    {
      "id": "8378",
      "name": "狩獵VIP區(禁煙/禁寵、限4人)",
-     "surface": "固定式帳篷",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "",
-     "dims": [],
-     "count": 2,
-     "unit": "帳"
-    },
-    {
-     "id": "8376",
-     "name": "帝王VIP區(禁煙/禁寵、限4人)",
      "surface": "固定式帳篷",
      "surfaceType": "other",
      "roofed": false,
@@ -14441,6 +14417,30 @@
      "sizeRaw": "",
      "dims": [],
      "count": 3,
+     "unit": "帳"
+    },
+    {
+     "id": "8863",
+     "name": "狩獵家庭包區(2帳)(禁煙/禁寵、限4人)",
+     "surface": "固定式帳篷",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 1,
+     "unit": "區"
+    },
+    {
+     "id": "8375",
+     "name": "狩獵梯田區(禁煙/禁寵、限4人)",
+     "surface": "固定式帳篷",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "",
+     "dims": [],
+     "count": 4,
      "unit": "帳"
     }
    ]
@@ -14851,18 +14851,6 @@
      "unit": "帳"
     },
     {
-     "id": "8506",
-     "name": "C區神殿帳(禁煙)(可加2人)",
-     "surface": "基本入住2人，最多可加2人",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "詳請見商品資訊",
-     "dims": [],
-     "count": 5,
-     "unit": "帳"
-    },
-    {
      "id": "8507",
      "name": "C2區神殿帳(禁煙)(可加2人)",
      "surface": "基本入住2人，最多可加2人",
@@ -14875,16 +14863,16 @@
      "unit": "帳"
     },
     {
-     "id": "8508",
-     "name": "D區小露營屋(禁煙)(可加2人)",
+     "id": "8506",
+     "name": "C區神殿帳(禁煙)(可加2人)",
      "surface": "基本入住2人，最多可加2人",
      "surfaceType": "other",
      "roofed": false,
      "kind": "furnished",
      "sizeRaw": "詳請見商品資訊",
      "dims": [],
-     "count": 3,
-     "unit": "間"
+     "count": 5,
+     "unit": "帳"
     },
     {
      "id": "8509",
@@ -14899,21 +14887,21 @@
      "unit": "間"
     },
     {
-     "id": "8510",
-     "name": "E區三人露營屋(禁煙)",
-     "surface": "限住3人，無法加人",
+     "id": "8508",
+     "name": "D區小露營屋(禁煙)(可加2人)",
+     "surface": "基本入住2人，最多可加2人",
      "surfaceType": "other",
      "roofed": false,
      "kind": "furnished",
      "sizeRaw": "詳請見商品資訊",
      "dims": [],
-     "count": 2,
+     "count": 3,
      "unit": "間"
     },
     {
-     "id": "8511",
-     "name": "F區四人露營屋(禁煙)",
-     "surface": "限住4人，無法加人",
+     "id": "8510",
+     "name": "E區三人露營屋(禁煙)",
+     "surface": "限住3人，無法加人",
      "surfaceType": "other",
      "roofed": false,
      "kind": "furnished",
@@ -14932,6 +14920,18 @@
      "sizeRaw": "詳請見商品資訊",
      "dims": [],
      "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "8511",
+     "name": "F區四人露營屋(禁煙)",
+     "surface": "限住4人，無法加人",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "詳請見商品資訊",
+     "dims": [],
+     "count": 2,
      "unit": "間"
     },
     {
@@ -14978,6 +14978,30 @@
    "hasLayoutMap": true,
    "zones": [
     {
+     "id": "8602",
+     "name": "星光露營車(含衛浴)",
+     "surface": "詳商品圖",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "4人入住",
+     "dims": [],
+     "count": 6,
+     "unit": "車"
+    },
+    {
+     "id": "8732",
+     "name": "晴天酒桶屋(含衛浴)",
+     "surface": "詳商品圖",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "2人入住",
+     "dims": [],
+     "count": 6,
+     "unit": "間"
+    },
+    {
      "id": "8960",
      "name": "草地A區",
      "surface": "草皮",
@@ -14993,30 +15017,6 @@
      ],
      "count": 4,
      "unit": "帳"
-    },
-    {
-     "id": "8732",
-     "name": "晴天酒桶屋(含衛浴)",
-     "surface": "詳商品圖",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "2人入住",
-     "dims": [],
-     "count": 6,
-     "unit": "間"
-    },
-    {
-     "id": "8602",
-     "name": "星光露營車(含衛浴)",
-     "surface": "詳商品圖",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "4人入住",
-     "dims": [],
-     "count": 6,
-     "unit": "車"
     }
    ]
   },
@@ -15037,78 +15037,6 @@
    "url": "https://www.easycamp.com.tw/Store_2661.html",
    "hasLayoutMap": true,
    "zones": [
-    {
-     "id": "8637",
-     "name": "雨棚A區",
-     "surface": "雨棚碎石",
-     "surfaceType": "gravel",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "6M*4M(高2.4M)",
-     "dims": [
-      {
-       "w": 4,
-       "l": 6,
-       "h": 2.4
-      }
-     ],
-     "count": 4,
-     "unit": "帳"
-    },
-    {
-     "id": "8638",
-     "name": "雨棚A1區",
-     "surface": "雨棚碎石",
-     "surfaceType": "gravel",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "6M*4M (高2.75M-3.1M)",
-     "dims": [
-      {
-       "w": 4,
-       "l": 6,
-       "h": 2.75
-      }
-     ],
-     "count": 3,
-     "unit": "帳"
-    },
-    {
-     "id": "8646",
-     "name": "雨棚A2區",
-     "surface": "雨棚水泥",
-     "surfaceType": "concrete",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "4M*4M (高2.75M-3.1M)",
-     "dims": [
-      {
-       "w": 4,
-       "l": 4,
-       "h": 2.75
-      }
-     ],
-     "count": 1,
-     "unit": "帳"
-    },
-    {
-     "id": "8640",
-     "name": "雨棚B區",
-     "surface": "雨棚水泥",
-     "surfaceType": "concrete",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "5M*4M (高2.75M-3.1M)",
-     "dims": [
-      {
-       "w": 4,
-       "l": 5,
-       "h": 2.75
-      }
-     ],
-     "count": 1,
-     "unit": "帳"
-    },
     {
      "id": "8639",
      "name": "碎石B區",
@@ -15161,8 +15089,38 @@
      "unit": "帳"
     },
     {
-     "id": "8642",
-     "name": "雨棚C區",
+     "id": "8644",
+     "name": "雙人輕露營",
+     "surface": "2人免裝備",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "詳請見商品資訊",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "8638",
+     "name": "雨棚A1區",
+     "surface": "雨棚碎石",
+     "surfaceType": "gravel",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "6M*4M (高2.75M-3.1M)",
+     "dims": [
+      {
+       "w": 4,
+       "l": 6,
+       "h": 2.75
+      }
+     ],
+     "count": 3,
+     "unit": "帳"
+    },
+    {
+     "id": "8646",
+     "name": "雨棚A2區",
      "surface": "雨棚水泥",
      "surfaceType": "concrete",
      "roofed": true,
@@ -15179,16 +15137,58 @@
      "unit": "帳"
     },
     {
-     "id": "8644",
-     "name": "雙人輕露營",
-     "surface": "2人免裝備",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "詳請見商品資訊",
-     "dims": [],
+     "id": "8637",
+     "name": "雨棚A區",
+     "surface": "雨棚碎石",
+     "surfaceType": "gravel",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "6M*4M(高2.4M)",
+     "dims": [
+      {
+       "w": 4,
+       "l": 6,
+       "h": 2.4
+      }
+     ],
+     "count": 4,
+     "unit": "帳"
+    },
+    {
+     "id": "8640",
+     "name": "雨棚B區",
+     "surface": "雨棚水泥",
+     "surfaceType": "concrete",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "5M*4M (高2.75M-3.1M)",
+     "dims": [
+      {
+       "w": 4,
+       "l": 5,
+       "h": 2.75
+      }
+     ],
      "count": 1,
-     "unit": "間"
+     "unit": "帳"
+    },
+    {
+     "id": "8642",
+     "name": "雨棚C區",
+     "surface": "雨棚水泥",
+     "surfaceType": "concrete",
+     "roofed": true,
+     "kind": "pitch",
+     "sizeRaw": "4M*4M (高2.75M-3.1M)",
+     "dims": [
+      {
+       "w": 4,
+       "l": 4,
+       "h": 2.75
+      }
+     ],
+     "count": 1,
+     "unit": "帳"
     }
    ]
   },
@@ -15306,60 +15306,9 @@
    "hasLayoutMap": true,
    "zones": [
     {
-     "id": "8866",
-     "name": "草地區",
-     "surface": "草皮",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5M*8M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 8
-      }
-     ],
-     "count": 8,
-     "unit": "帳"
-    },
-    {
-     "id": "8867",
-     "name": "龍柏區",
-     "surface": "草皮",
-     "surfaceType": "grass",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "4M*8M",
-     "dims": [
-      {
-       "w": 4,
-       "l": 8
-      }
-     ],
-     "count": 4,
-     "unit": "帳"
-    },
-    {
-     "id": "8868",
-     "name": "車露AB區(限平日)",
-     "surface": "碎石",
-     "surfaceType": "gravel",
-     "roofed": false,
-     "kind": "pitch",
-     "sizeRaw": "5M*6M",
-     "dims": [
-      {
-       "w": 5,
-       "l": 6
-      }
-     ],
-     "count": 8,
-     "unit": "帳"
-    },
-    {
-     "id": "8869",
-     "name": "4人輕露營(春曉)",
-     "surface": "可加2人",
+     "id": "8872",
+     "name": "4人輕露營(冬菊)",
+     "surface": "限4人",
      "surfaceType": "other",
      "roofed": false,
      "kind": "furnished",
@@ -15371,6 +15320,18 @@
     {
      "id": "8870",
      "name": "4人輕露營(夏荷)",
+     "surface": "可加2人",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "含衛浴",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
+    },
+    {
+     "id": "8869",
+     "name": "4人輕露營(春曉)",
      "surface": "可加2人",
      "surfaceType": "other",
      "roofed": false,
@@ -15393,16 +15354,55 @@
      "unit": "間"
     },
     {
-     "id": "8872",
-     "name": "4人輕露營(冬菊)",
-     "surface": "限4人",
-     "surfaceType": "other",
+     "id": "8866",
+     "name": "草地區",
+     "surface": "草皮",
+     "surfaceType": "grass",
      "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "含衛浴",
-     "dims": [],
-     "count": 1,
-     "unit": "間"
+     "kind": "pitch",
+     "sizeRaw": "5M*8M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 8
+      }
+     ],
+     "count": 8,
+     "unit": "帳"
+    },
+    {
+     "id": "8868",
+     "name": "車露AB區(限平日)",
+     "surface": "碎石",
+     "surfaceType": "gravel",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "5M*6M",
+     "dims": [
+      {
+       "w": 5,
+       "l": 6
+      }
+     ],
+     "count": 8,
+     "unit": "帳"
+    },
+    {
+     "id": "8867",
+     "name": "龍柏區",
+     "surface": "草皮",
+     "surfaceType": "grass",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "4M*8M",
+     "dims": [
+      {
+       "w": 4,
+       "l": 8
+      }
+     ],
+     "count": 4,
+     "unit": "帳"
     }
    ]
   }

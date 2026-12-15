@@ -46,3 +46,20 @@ export function zoneDims(sizeRaw: string): Dim[] {
   if (dims.length !== 1 || !PER_ZONE_RE.test(sizeRaw)) return dims;
   return [{ ...dims[0], label: dims[0].label ?? '全區', whole: true }];
 }
+
+/**
+ * Orders "A區" < "B區" and "區2" < "區10". Compares by code unit rather than locale so the result
+ * is the same on every machine and Node version.
+ */
+export function naturalCompare(a: string, b: string): number {
+  const split = (t: string) => t.match(/\d+|\D+/g) ?? [];
+  const pa = split(a);
+  const pb = split(b);
+  for (let i = 0; i < Math.min(pa.length, pb.length); i++) {
+    const [x, y] = [pa[i], pb[i]];
+    const bothNumbers = /^\d/.test(x) && /^\d/.test(y);
+    const diff = bothNumbers ? Number(x) - Number(y) : x < y ? -1 : x > y ? 1 : 0;
+    if (diff !== 0) return diff;
+  }
+  return pa.length - pb.length;
+}
