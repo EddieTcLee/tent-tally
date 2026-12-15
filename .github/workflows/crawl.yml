@@ -1,0 +1,63 @@
+# Weekly crawl of campsite pitch sizes, proposed as a pull request.
+#
+# Needs the repository setting Settings > Actions > General > Workflow permissions >
+# "Allow GitHub Actions to create and approve pull requests" (off by default). Without it the
+# `gh pr create` step fails, and so does this job, rather than going green with no PR.
+#
+# One branch (data/weekly-crawl) is force-pushed every week, so a single PR is kept up to date
+# instead of a new one opening each week.
+name: Weekly campsite data refresh
+
+on:
+  schedule:
+    - cron: '0 19 * * 0' # Mondays 03:00 Asia/Taipei
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: weekly-crawl
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # Exits non-zero (and leaves the data untouched) when any campsite page can't be read after
+      # retries, when fewer than 80% of pages parse, or when the number of pitch zones with a size
+      # drops below 80% of the current data file's, e.g. after a site redesign or an IP block.
+      - run: npm run crawl
+      - run: npm test
+      - name: Open or update the pull request when the data changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: data/weekly-crawl
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- public/data/campsites.json; then
+            echo "No data changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add public/data/campsites.json
+          git commit -m "data: refresh campsite pitch sizes"
+          git push --force origin "$BRANCH"
+
+          open_prs="$(gh pr list --head "$BRANCH" --base main --state open --json number --jq 'length')"
+          if [ "$open_prs" -gt 0 ]; then
+            echo "Updated the open pull request for $BRANCH."
+          else
+            gh pr create --base main --head "$BRANCH" \
+              --title "Refresh campsite pitch sizes" \
+              --body "Automated weekly crawl, updated in place each week until merged. Review the diff before merging: merging deploys it."
+          fi
