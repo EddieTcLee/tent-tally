@@ -404,6 +404,16 @@ p {
   padding-bottom: 4px;
 }
 
+.hint-more {
+  margin-top: 4px;
+  padding-bottom: 4px;
+  color: var(--accent-strong);
+}
+
+.status-action {
+  margin: 2px 0 4px;
+}
+
 .issues {
   list-style: none;
   margin: 0;
@@ -617,6 +627,14 @@ p {
   font-weight: 700;
 }
 
+/* A section title with an action on the same line. */
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
 .pitch-card {
   display: flex;
   flex-direction: column;
@@ -673,6 +691,11 @@ p {
 .tag.is-muted {
   background: var(--surface-2);
   color: var(--muted);
+}
+
+.tag.is-warn {
+  background: var(--warn-soft);
+  color: var(--warn);
 }
 
 /* ---- form controls ---- */
@@ -811,6 +834,7 @@ input[type='range'] {
   .icon-btn:hover:not(:disabled),
   .tool-btn:hover:not(:disabled),
   .camp-row:hover,
+  .match-btn:hover:not([aria-pressed='true']),
   .preset:hover,
   .item-row:hover {
     background-color: var(--surface-2);
@@ -958,6 +982,142 @@ input[type='range'] {
 }
 
 .size-btn[aria-pressed='true'] .size-main::before {
+  content: '✓ ';
+}
+
+/* ---- 查帳 (reverse lookup) ---- */
+.lookup-gear {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 10px;
+  padding: 8px 8px 8px 12px;
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+}
+
+.lookup-gear-text {
+  font-weight: 600;
+}
+
+.lookup-gear-text span {
+  white-space: nowrap;
+}
+
+.lookup-gear .btn-small {
+  align-self: auto;
+}
+
+.lookup-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.lookup-results {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lookup-headline {
+  font-weight: 600;
+}
+
+.lookup-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.lookup-camps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.lookup-camp-row {
+  position: relative;
+  padding-right: 36px;
+}
+
+.lookup-camp-row::after {
+  content: '';
+  position: absolute;
+  top: 18px;
+  right: 14px;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid var(--muted);
+  border-bottom: 2px solid var(--muted);
+  transform: rotate(45deg);
+}
+
+.lookup-camp-row[aria-expanded='true'] {
+  border-color: var(--accent);
+}
+
+.lookup-camp-row[aria-expanded='true']::after {
+  top: 22px;
+  transform: rotate(-135deg);
+}
+
+.lookup-camp-detail {
+  padding: 2px 4px 6px 12px;
+}
+
+.lookup-matches {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.match-btn {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: 'size action' 'tags tags';
+  align-items: center;
+  gap: 4px 8px;
+  width: 100%;
+  min-height: var(--tap);
+  padding: 7px 12px;
+  border: 1.5px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--surface);
+  text-align: left;
+}
+
+.match-btn .size-main {
+  grid-area: size;
+  color: var(--accent-strong);
+  overflow-wrap: anywhere;
+}
+
+.match-tags {
+  grid-area: tags;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.match-action {
+  grid-area: action;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent-strong);
+}
+
+.match-btn[aria-pressed='true'] {
+  background: var(--accent-soft);
+  box-shadow: inset 4px 0 0 var(--accent);
+}
+
+.match-btn[aria-pressed='true'] .match-action::before {
   content: '✓ ';
 }
 
@@ -1169,20 +1329,29 @@ input[type='range'] {
 /* ------------------------------------------------------------------------------------------------
    Toasts
    ------------------------------------------------------------------------------------------------ */
+/*
+ * Inside the 3D view (.viewport), bottom centre, stacked upwards from just above the strip reserved
+ * for the selection bar, and never taller than the room between that strip and the status card's
+ * verdict line: neither is ever covered. The oldest toast is the one cut off if they don't fit.
+ */
 .toasts {
-  position: fixed;
-  top: calc(var(--topbar-h) + 10px);
+  position: absolute;
   left: 50%;
-  z-index: 20;
+  bottom: calc(var(--frame-inset-bottom) + 4px);
+  z-index: 3;
   display: flex;
   flex-direction: column;
+  justify-content: flex-end;
   gap: 8px;
-  width: min(92vw, 420px);
+  width: min(calc(100% - 20px), 420px);
+  max-height: calc(100% - var(--frame-inset-top) - var(--frame-inset-bottom) - 12px);
+  overflow: hidden;
   transform: translateX(-50%);
   pointer-events: none;
 }
 
 .toast {
+  flex: none;
   position: relative;
   padding: 10px 14px;
   border-radius: var(--radius);

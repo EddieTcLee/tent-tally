@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import type { ChangeKind, ItemPreset, Plan } from '../../src/api';
+import type { ChangeKind, Item, ItemPreset, Plan } from '../../src/api';
 import { checkPlan } from '../../src/core/check';
 import { DEFAULT_PLAN, MAX_ITEMS, createStore } from '../../src/core/store';
 import { shareString } from './helpers';
@@ -311,6 +311,154 @@ describe('other edits', () => {
     store.setSite({ l: 8, w: 5, surface: 'grass' });
     expect(store.get().items[0].x).toBe(9);
     expect(changes).toEqual(['all']);
+  });
+});
+
+describe('transact', () => {
+  const pitch = { l: 10, w: 6, surface: 'gravel' as const, campId: 'easycamp-1', zoneId: '2', label: '營區 · A區' };
+
+  function storeWithTwoItems() {
+    const store = createStore();
+    const a = store.addItem(dome);
+    const b = store.addItem(car);
+    return { store, a, b };
+  }
+
+  it('applies a batch as one notification and one undo step', () => {
+    const { store, a, b } = storeWithTwoItems();
+    const before = store.get();
+    const changes = recordChanges(store);
+    store.transact(() => {
+      store.setSite(pitch);
+      store.updateItem(a.id, { x: -2, rot: 90 });
+      store.updateItem(b.id, { x: 2 });
+    });
+    expect(changes).toEqual(['all']);
+    const after = store.get();
+    expect(after.site).toEqual(pitch);
+    expect(after.items.map((i) => [i.x, i.rot])).toEqual([
+      [-2, 90],
+      [2, 0],
+    ]);
+
+    store.undo();
+    expect(store.get()).toBe(before);
+    store.redo();
+    expect(store.get()).toBe(after);
+    store.undo();
+    store.undo();
+    store.undo();
+    expect(store.get().items).toEqual([]);
+    expect(store.canUndo()).toBe(false);
+  });
+
+  it('notifies listeners with the finished plan, not the steps in between', () => {
+    const { store, a } = storeWithTwoItems();
+    const seen: Plan[] = [];
+    store.subscribe((plan) => seen.push(plan));
+    store.transact(() => {
+      store.updateItem(a.id, { x: 1 });
+      store.updateItem(a.id, { x: 2 });
+    });
+    expect(seen).toEqual([store.get()]);
+    expect(seen[0].items[0].x).toBe(2);
+  });
+
+  it('changes nothing, records nothing and rethrows when the callback throws', () => {
+    const { store, a, b } = storeWithTwoItems();
+    store.updateItem(a.id, { x: 1 });
+    store.undo(); // leaves a redo step, which must survive too
+    store.select(a.id);
+    const before = store.get();
+    const changes = recordChanges(store);
+    const failure = new Error('boom');
+
+    expect(() =>
+      store.transact(() => {
+        store.setSite(pitch);
+        store.removeItem(a.id);
+        store.addItem(tarp);
+        store.updateItem(b.id, { x: 3 }, { transient: true });
+        throw failure;
+      }),
+    ).toThrow(failure);
+
+    expect(changes).toEqual([]);
+    expect(store.get()).toBe(before);
+    expect(store.selectedId()).toBe(a.id);
+    expect(store.canRedo()).toBe(true);
+    store.redo();
+    expect(store.get().items[0].x).toBe(1);
+    store.undo();
+    store.undo();
+    store.undo();
+    expect(store.get().items).toEqual([]);
+    expect(store.canUndo()).toBe(false);
+  });
+
+  it('records nothing for a batch that changes nothing', () => {
+    const { store, a } = storeWithTwoItems();
+    const before = store.get();
+    const changes = recordChanges(store);
+    store.transact(() => store.updateItem(a.id, { x: a.x }));
+    store.transact(() => {});
+    expect(changes).toEqual([]);
+    expect(store.get()).toBe(before);
+    store.undo();
+    expect(store.get().items).toHaveLength(1);
+  });
+
+  it('joins nested batches to the outer one; an inner failure undoes only the inner part', () => {
+    const { store, a, b } = storeWithTwoItems();
+    const changes = recordChanges(store);
+    store.transact(() => {
+      store.updateItem(a.id, { x: 1 });
+      store.transact(() => store.updateItem(b.id, { x: 2 }));
+      try {
+        store.transact(() => {
+          store.updateItem(a.id, { x: 3 });
+          throw new Error('inner');
+        });
+      } catch {
+        // the outer batch carries on without the inner one
+      }
+    });
+    expect(changes).toEqual(['all']);
+    expect(store.get().items.map((i) => i.x)).toEqual([1, 2]);
+    store.undo();
+    expect(store.get().items.map((i) => i.x)).toEqual([a.x, b.x]);
+  });
+
+  it('folds a drag in progress into the batch, as any committed change does', () => {
+    const { store, a } = storeWithTwoItems();
+    store.updateItem(a.id, { x: 1 }, { transient: true });
+    store.updateItem(a.id, { x: 1.5 }, { transient: true });
+    store.transact(() => store.setSite(pitch));
+    expect(store.get().items[0].x).toBe(1.5);
+    store.undo();
+    expect(store.get().items[0].x).toBe(a.x);
+    expect(store.get().site).toEqual(DEFAULT_PLAN.site);
+  });
+
+  it('keeps a drag in progress when the batch changes nothing', () => {
+    const { store, a } = storeWithTwoItems();
+    store.updateItem(a.id, { x: 1 }, { transient: true });
+    store.transact(() => {});
+    store.updateItem(a.id, { x: 1 });
+    store.undo();
+    expect(store.get().items[0].x).toBe(a.x);
+  });
+
+  it('keeps the selection made inside the batch and clears the redo history', () => {
+    const { store, a } = storeWithTwoItems();
+    store.updateItem(a.id, { x: 1 });
+    store.undo();
+    let added: Item | null = null;
+    store.transact(() => {
+      added = store.addItem(dome);
+    });
+    expect(store.selectedId()).toBe(added!.id);
+    expect(store.canRedo()).toBe(false);
   });
 });
 

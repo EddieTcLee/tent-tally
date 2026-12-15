@@ -3,18 +3,12 @@
  * All camp / zone strings come from a third-party site and only ever reach the DOM as text.
  */
 import type { Camp, CampData, Dim, Site, Zone } from '../api';
-import { loadCamps } from '../core/catalog';
-import { usableCamps } from './campRecords';
+import { isPlannableDim } from '../core/lookup';
+import { isPickedDim, loadCampList } from './campRecords';
 import { fill, h } from './dom';
-import { normalise, num, SURFACE_LABELS } from './format';
+import { campPlace, dimSize, normalise, num, zoneFacts } from './format';
 
 const MAX_RESULTS = 30;
-
-/** North to south, then the east coast and the islands. */
-const CITY_ORDER = [
-  '基隆市', '台北市', '新北市', '桃園市', '新竹市', '新竹縣', '苗栗縣', '台中市', '彰化縣', '南投縣', '雲林縣',
-  '嘉義市', '嘉義縣', '台南市', '高雄市', '屏東縣', '宜蘭縣', '花蓮縣', '台東縣', '澎湖縣', '金門縣', '連江縣',
-];
 
 interface CampSearchOptions {
   onPick(camp: Camp, zone: Zone, dim: Dim): void;
@@ -73,9 +67,9 @@ export function createCampSearch(o: CampSearchOptions): CampSearch {
 
   function load() {
     body.replaceChildren(h('p', { class: 'muted' }, '正在載入營區資料…'));
-    loadCamps()
-      .then((data) => {
-        camps = sortByCity(usableCamps(data.camps));
+    loadCampList()
+      .then(({ data, camps: list }) => {
+        camps = list;
         haystacks.clear();
         for (const camp of camps) haystacks.set(camp, normalise(`${camp.name} ${camp.city} ${camp.district}`));
         fillCities();
@@ -125,7 +119,7 @@ export function createCampSearch(o: CampSearchOptions): CampSearch {
       'button',
       { class: 'camp-row', on: { click: () => openCamp(camp, btn) } },
       h('span', { class: 'camp-row-name' }, camp.name),
-      h('span', { class: 'camp-row-meta' }, place(camp), h('span', { class: sized ? 'tag' : 'tag is-muted' }, sizeNote)),
+      h('span', { class: 'camp-row-meta' }, campPlace(camp), h('span', { class: sized ? 'tag' : 'tag is-muted' }, sizeNote)),
     );
     return h('li', null, btn);
   }
@@ -138,7 +132,7 @@ export function createCampSearch(o: CampSearchOptions): CampSearch {
       body,
       h('button', { class: 'btn btn-quiet back-btn', on: { click: closeCamp } }, '‹ 回到營區列表'),
       name,
-      h('p', { class: 'muted small' }, camp.altitude ? `${place(camp)} · ${camp.altitude}` : place(camp)),
+      h('p', { class: 'muted small' }, camp.altitude ? `${campPlace(camp)} · ${camp.altitude}` : campPlace(camp)),
       sourceLink(camp),
       h('ul', { class: 'zones' }, ...camp.zones.map((zone) => zoneRow(camp, zone))),
     );
@@ -154,15 +148,11 @@ export function createCampSearch(o: CampSearchOptions): CampSearch {
   }
 
   function zoneRow(camp: Camp, zone: Zone) {
-    const meta = [zone.surface || SURFACE_LABELS[zone.surfaceType]];
-    if (zone.roofed && !zone.surface.includes('雨棚')) meta.push('有雨棚');
-    if (zone.count !== null) meta.push(`${zone.count} ${zone.unit ?? ''}`.trim());
-
     const li = h(
       'li',
       { class: zone.kind === 'furnished' ? 'zone is-furnished' : 'zone' },
       h('h4', { class: 'zone-name' }, zone.name),
-      h('p', { class: 'muted small' }, meta.join(' · ')),
+      h('p', { class: 'muted small' }, zoneFacts(zone)),
     );
 
     if (zone.kind === 'furnished') {
@@ -182,11 +172,20 @@ export function createCampSearch(o: CampSearchOptions): CampSearch {
   }
 
   function sizeButton(camp: Camp, zone: Zone, dim: Dim) {
-    const notes = [dim.label, dim.h !== undefined ? `淨高 ${num(dim.h)} m` : null].filter(Boolean).join(' · ');
+    // A size the pitch model can't hold would be planned clamped (e.g. a 1.2 m shelter as 1.5 m):
+    // shown, but not offered, like the 查帳 tab, which skips it.
+    const plannable = isPlannableDim(dim);
+    const notes = [dim.label, dim.h !== undefined ? `淨高 ${num(dim.h)} m` : null, plannable ? null : '超出可規劃範圍']
+      .filter(Boolean)
+      .join(' · ');
     const btn = h(
       'button',
-      { class: 'size-btn', attrs: { 'aria-pressed': 'false' }, on: { click: () => o.onPick(camp, zone, dim) } },
-      h('span', { class: 'size-main' }, `${num(dim.w)} × ${num(dim.l)} m`),
+      {
+        class: 'size-btn',
+        attrs: { 'aria-pressed': 'false', disabled: !plannable },
+        on: { click: () => o.onPick(camp, zone, dim) },
+      },
+      h('span', { class: 'size-main' }, dimSize(dim)),
       notes ? h('span', { class: 'size-note' }, notes) : null,
     );
     sizeButtons.push({ btn, campId: camp.id, zoneId: zone.id, dim });
@@ -196,8 +195,7 @@ export function createCampSearch(o: CampSearchOptions): CampSearch {
   function syncSite(next: Site) {
     site = next;
     for (const { btn, campId, zoneId, dim } of sizeButtons) {
-      const active = next.campId === campId && next.zoneId === zoneId && near(next.l, dim.l) && near(next.w, dim.w);
-      btn.setAttribute('aria-pressed', String(active));
+      btn.setAttribute('aria-pressed', String(isPickedDim(next, campId, zoneId, dim)));
     }
   }
 
@@ -205,27 +203,12 @@ export function createCampSearch(o: CampSearchOptions): CampSearch {
   return { el, syncSite };
 }
 
-function place(camp: Camp): string {
-  return [camp.city, camp.district].filter(Boolean).join(' ') || '地點未標示';
-}
-
-function sourceLink(camp: Camp): HTMLElement | null {
+/** Link back to the camp's page on the source site; null unless the URL is https. */
+export function sourceLink(camp: Camp): HTMLElement | null {
   if (!camp.url.startsWith('https://')) return null;
   return h(
     'a',
     { class: 'source-link', attrs: { href: camp.url, target: '_blank', rel: 'noopener' } },
     camp.hasLayoutMap ? '在露營樂查看（含配置圖）' : '在露營樂查看',
   );
-}
-
-function sortByCity(camps: Camp[]): Camp[] {
-  const rank = (camp: Camp) => {
-    const i = CITY_ORDER.indexOf(normalise(camp.city));
-    return i === -1 ? CITY_ORDER.length : i;
-  };
-  return [...camps].sort((a, b) => rank(a) - rank(b));
-}
-
-function near(a: number, b: number): boolean {
-  return Math.abs(a - b) < 0.005;
 }

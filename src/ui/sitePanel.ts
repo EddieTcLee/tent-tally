@@ -1,6 +1,7 @@
 /** ① 營位 tab: current pitch, campsite search, custom size, guy-line margin. */
 import type { Plan, Site, Store, SurfaceType } from '../api';
 import { DATA_NOTICE } from '../config';
+import { isPlannableDim, siteFromZone } from '../core/lookup';
 import { createCampSearch } from './campSearch';
 import { numberField, selectField } from './controls';
 import { h } from './dom';
@@ -31,16 +32,9 @@ export function createSitePanel(store: Store): HTMLElement {
   const updated = h('span');
   const search = createCampSearch({
     onPick(camp, zone, dim) {
-      commitSite({
-        l: dim.l,
-        w: dim.w,
-        surface: zone.surfaceType,
-        roofH: zone.roofed ? dim.h : undefined,
-        roofed: zone.roofed || undefined,
-        campId: camp.id,
-        zoneId: zone.id,
-        label: `${camp.name} · ${zone.name}`,
-      });
+      // The button is disabled for these; never plan on a silently clamped size.
+      if (!isPlannableDim(dim)) return;
+      commitSite(siteFromZone(camp, zone, dim));
       if (zone.roofed && dim.h === undefined) toast('這個營位有雨棚，但營區沒有公布淨高，可在「自訂尺寸」填入。');
     },
     onManual() {

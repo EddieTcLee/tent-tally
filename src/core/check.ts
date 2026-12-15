@@ -17,6 +17,21 @@ export function occupiesGround(kind: ItemKind): boolean {
   return GROUND_KINDS.has(kind);
 }
 
+/** Taller than the pitch's published clear height: a 'too-tall' error. Only tents, tarps and cars count. */
+export function tooTall(item: Item, site: Site): boolean {
+  return HEIGHT_LIMITED_KINDS.has(item.kind) && site.roofH !== undefined && item.h - site.roofH > FIT_TOLERANCE;
+}
+
+/** A guy-line margin is reserved around tents only, and only when the margin is above zero. */
+export function reservesRope(item: Item, ropeMargin: number): boolean {
+  return item.kind === 'tent' && ropeMargin > 0;
+}
+
+/** Whether `ropeMargin` changes anything for these items; when it doesn't, every fit is 'full'. */
+export function ropeReserveApplies(items: readonly Item[], ropeMargin: number): boolean {
+  return items.some((item) => reservesRope(item, ropeMargin));
+}
+
 export function checkPlan(plan: Plan): CheckResult {
   const bodies = new Map(plan.items.map((item) => [item.id, worldFootprint(item)]));
   const issues: Issue[] = [
@@ -40,7 +55,7 @@ function boundaryIssue(item: Item, body: Pt[], plan: Plan): Issue[] {
   if (bodyOut > FIT_TOLERANCE) {
     return [issue(item, 'error', 'outside', `${quote(item)}超出營位 ${cm(bodyOut)} cm`)];
   }
-  if (item.kind !== 'tent' || plan.ropeMargin <= 0) return [];
+  if (!reservesRope(item, plan.ropeMargin)) return [];
   const ropeOut = overhang(worldFootprint(item, plan.ropeMargin), plan.site);
   if (ropeOut > FIT_TOLERANCE) {
     return [issue(item, 'warn', 'rope-outside', `${quote(item)}營繩範圍超出營位 ${cm(ropeOut)} cm`)];
@@ -50,16 +65,30 @@ function boundaryIssue(item: Item, body: Pt[], plan: Plan): Issue[] {
 
 function overlapIssues(items: Item[], bodies: Map<number, Pt[]>): Issue[] {
   const ground = items.filter((item) => occupiesGround(item.kind));
+  // Broad phase: convex outlines whose bounding boxes don't overlap can't overlap either.
+  const boxes = ground.map((item) => boundingBox(bodies.get(item.id)!));
   const issues: Issue[] = [];
   for (let i = 0; i < ground.length; i++) {
     for (let j = i + 1; j < ground.length; j++) {
       const [a, b] = [ground[i], ground[j]];
+      if (!boxesOverlap(boxes[i], boxes[j])) continue;
       if (polygonsOverlap(bodies.get(a.id)!, bodies.get(b.id)!)) {
         issues.push({ ...issue(a, 'error', 'overlap', `${quote(a)}與${quote(b)}重疊`), otherId: b.id });
       }
     }
   }
   return issues;
+}
+
+/** [minX, maxX, minZ, maxZ] */
+function boundingBox(poly: Pt[]): [number, number, number, number] {
+  const xs = poly.map(([x]) => x);
+  const zs = poly.map(([, z]) => z);
+  return [Math.min(...xs), Math.max(...xs), Math.min(...zs), Math.max(...zs)];
+}
+
+function boxesOverlap(a: readonly number[], b: readonly number[]): boolean {
+  return a[0] < b[1] && b[0] < a[1] && a[2] < b[3] && b[2] < a[3];
 }
 
 /**
@@ -73,7 +102,7 @@ function heightIssue(item: Item, site: Site): Issue[] {
     if (site.roofed !== true) return [];
     return [issue(item, 'warn', 'roof-unknown', `${quote(item)}高 ${cm(item.h)} cm，雨棚淨高未公布，請向營區確認`)];
   }
-  if (item.h - roofH <= FIT_TOLERANCE) return [];
+  if (!tooTall(item, site)) return [];
   return [issue(item, 'error', 'too-tall', `${quote(item)}高 ${cm(item.h)} cm，超過雨棚淨高 ${cm(roofH)} cm`)];
 }
 

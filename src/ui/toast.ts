@@ -10,8 +10,12 @@ export interface ToastOptions {
   duration?: number;
 }
 
+/**
+ * Toasts sit at the bottom of the 3D view, just above the strip kept for the selection bar, so they
+ * never cover the status card's verdict or the selection bar (and on phones they stay above the sheet).
+ */
 export function toast(message: string, opts: ToastOptions = {}): void {
-  region ??= document.body.appendChild(
+  region ??= (document.querySelector('.viewport') ?? document.body).appendChild(
     h('div', { class: 'toasts', attrs: { role: 'status', 'aria-live': 'polite' } }),
   );
   const item = h('div', { class: 'toast' }, h('p', null, message));

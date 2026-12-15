@@ -1,5 +1,5 @@
 /** Wording and number formatting shared by the panels. */
-import type { ItemKind, Status, SurfaceType } from '../api';
+import type { Camp, Dim, ItemKind, Status, SurfaceType, Zone } from '../api';
 
 export const SURFACE_LABELS: Record<SurfaceType, string> = {
   grass: '草地',
@@ -31,6 +31,24 @@ export function itemSize(x: { kind: ItemKind; l: number; w: number; h: number },
 
 export function capacityLabel(capacity: string): string {
   return /人$/.test(capacity) ? capacity : `${capacity} 人`;
+}
+
+/** "新竹縣 尖石鄉". */
+export function campPlace(camp: Camp): string {
+  return [camp.city, camp.district].filter(Boolean).join(' ') || '地點未標示';
+}
+
+/** Surface as published, shelter, and how many pitches: "草地 · 有雨棚 · 7 帳". */
+export function zoneFacts(zone: Zone): string {
+  const facts = [zone.surface || SURFACE_LABELS[zone.surfaceType]];
+  if (zone.roofed && !zone.surface.includes('雨棚')) facts.push('有雨棚');
+  if (zone.count !== null) facts.push(`${zone.count} ${zone.unit ?? ''}`.trim());
+  return facts.join(' · ');
+}
+
+/** A published footprint as the campsite lists it, shorter side first: "5 × 8 m". */
+export function dimSize(dim: Dim): string {
+  return `${num(dim.w)} × ${num(dim.l)} m`;
 }
 
 /** "2026-12-15" → "2026/12/15". */

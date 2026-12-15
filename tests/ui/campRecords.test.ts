@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { usableCamps } from '../../src/ui/campRecords';
+import { isPickedDim, sortByCity, usableCamps } from '../../src/ui/campRecords';
 
 const zone = {
   id: 'z1',
@@ -61,5 +61,23 @@ describe('usableCamps', () => {
         unit: null,
       },
     ]);
+  });
+});
+
+describe('sortByCity', () => {
+  it('orders camps north to south, unknown cities last, otherwise keeping their order', () => {
+    const at = (id: string, city: string) => ({ ...camp, id, city });
+    const sorted = sortByCity(usableCamps([at('a', ''), at('b', '南投縣'), at('c', '臺北市'), at('d', '新竹縣'), at('e', '南投縣')]));
+    expect(sorted.map((c) => c.id)).toEqual(['c', 'd', 'b', 'e', 'a']);
+  });
+});
+
+describe('isPickedDim', () => {
+  const site = { l: 10, w: 5, surface: 'grass' as const, campId: 'c1', zoneId: 'z1' };
+  it('matches the footprint the pitch came from, and nothing after a resize', () => {
+    expect(isPickedDim(site, 'c1', 'z1', { w: 5, l: 10 })).toBe(true);
+    expect(isPickedDim(site, 'c1', 'z1', { w: 5, l: 8 })).toBe(false);
+    expect(isPickedDim(site, 'c1', 'z2', { w: 5, l: 10 })).toBe(false);
+    expect(isPickedDim({ ...site, campId: undefined, zoneId: undefined }, 'c1', 'z1', { w: 5, l: 10 })).toBe(false);
   });
 });

@@ -5,9 +5,13 @@
  */
 import type { Issue, Plan, Status, Store } from '../api';
 import { checkPlan } from '../core/check';
-import { h, icon, ICONS } from './dom';
+import { autoArrange } from './arrange';
+import { fill, h, icon, ICONS } from './dom';
 
 const MAX_ISSUES = 4;
+
+/** Problems that moving items around can fix (unlike, say, a tent taller than the shelter). */
+const placementError = (issue: Issue) => issue.level === 'error' && (issue.code === 'outside' || issue.code === 'overlap');
 
 const VERDICT: Record<Status, string> = {
   ok: '放得下 ✓',
@@ -83,6 +87,7 @@ export function createStatusCard(store: Store): HTMLElement {
           h('li', null, '在「裝備」加入帳篷、天幕或車輛'),
           h('li', null, '在畫面上拖曳物件，調整擺放位置'),
         ),
+        h('p', { class: 'hint-more' }, '有了裝備，「查帳」會幫你找出放得下的營位'),
       );
       return;
     }
@@ -101,13 +106,17 @@ export function createStatusCard(store: Store): HTMLElement {
       return;
     }
     const more = result.issues.length - MAX_ISSUES;
-    detail.replaceChildren(
+    fill(
+      detail,
       h(
         'ul',
         { class: 'issues' },
         ...result.issues.slice(0, MAX_ISSUES).map(issueRow),
         more > 0 ? h('li', { class: 'issues-more' }, `還有 ${more} 項`) : null,
       ),
+      result.issues.some(placementError)
+        ? h('button', { class: 'btn btn-small status-action', on: { click: () => autoArrange(store) } }, '試試自動排列')
+        : null,
     );
   }
 

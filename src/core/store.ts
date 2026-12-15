@@ -6,7 +6,7 @@
  * deep-frozen (site, items array, items), so one handed out by get() can't be changed by accident.
  *
  * Notifications: 'items' and 'all' may also change the selection (add, duplicate, remove, undo);
- * 'site' also covers the rope margin.
+ * 'site' also covers the rope margin. Inside transact() nothing is sent until the batch ends as one 'all'.
  */
 import type { ChangeKind, Item, ItemPatch, ItemPreset, Plan, Pt, Site, Store } from '../api';
 import { FIT_TOLERANCE, occupiesGround } from './check';
@@ -39,6 +39,15 @@ const DUPLICATE_OFFSET = 0.5;
 
 type Listener = (plan: Plan, change: ChangeKind) => void;
 
+/** Everything transact() puts back when its callback throws. */
+interface Snapshot {
+  plan: Plan;
+  selected: number | null;
+  past: Plan[];
+  future: Plan[];
+  gestureBase: Plan | null;
+}
+
 /** `initial` is frozen in place and used as is. */
 export function createStore(initial: Plan = DEFAULT_PLAN): Store {
   let plan = deepFreezePlan(initial);
@@ -48,9 +57,12 @@ export function createStore(initial: Plan = DEFAULT_PLAN): Store {
   let future: Plan[] = [];
   /** The plan as it was before the transient gesture in progress, if any. */
   let gestureBase: Plan | null = null;
+  /** How many transact() calls are running; listeners hear nothing until the outermost one ends. */
+  let transactDepth = 0;
   const listeners = new Set<Listener>();
 
   const emit = (change: ChangeKind) => {
+    if (transactDepth > 0) return;
     for (const listener of [...listeners]) listener(plan, change);
   };
   const find = (id: number) => plan.items.find((item) => item.id === id);
@@ -85,6 +97,24 @@ export function createStore(initial: Plan = DEFAULT_PLAN): Store {
     selected = item.id;
     commit(withItems([...plan.items, item]), 'items');
     return item;
+  }
+
+  /**
+   * Ends the outermost transaction: whatever the steps inside recorded, history becomes what it was
+   * plus one step back to `before` (to before the drag, if one was in progress), as commit() does.
+   */
+  function settle(before: Snapshot) {
+    past = before.past;
+    future = before.future;
+    if (plan === before.plan) {
+      gestureBase = before.gestureBase;
+      if (selected !== before.selected) emit('selection');
+      return;
+    }
+    pushPast(before.gestureBase ?? before.plan);
+    future = [];
+    gestureBase = null;
+    emit('all');
   }
 
   return {
@@ -174,6 +204,21 @@ export function createStore(initial: Plan = DEFAULT_PLAN): Store {
       if (plan.items.length === 0) return;
       selected = null;
       commit(withItems([]), 'all');
+    },
+
+    transact(fn: () => void) {
+      // nextId is deliberately not rolled back: ids are never reused.
+      const before: Snapshot = { plan, selected, past, future, gestureBase };
+      transactDepth++;
+      try {
+        fn();
+      } catch (error) {
+        ({ plan, selected, past, future, gestureBase } = before);
+        throw error;
+      } finally {
+        transactDepth--;
+      }
+      if (transactDepth === 0) settle(before);
     },
 
     undo() {

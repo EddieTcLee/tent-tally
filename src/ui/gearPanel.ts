@@ -3,6 +3,7 @@ import type { ItemKind, Plan, Status, Store } from '../api';
 import { checkPlan } from '../core/check';
 import { genericPresets, KIND_LABELS } from '../core/catalog';
 import { addPreset, atItemLimit, ITEM_LIMIT_TEXT } from './actions';
+import { autoArrange } from './arrange';
 import { h } from './dom';
 import { itemSize, STATUS_TEXT } from './format';
 import { createItemEditor } from './itemEditor';
@@ -57,6 +58,7 @@ export function createGearPanel(store: Store): HTMLElement {
   // --- list ------------------------------------------------------------------------------------
   const list = h('ul', { class: 'item-list', attrs: { 'aria-labelledby': 'items-heading' } });
   const empty = h('p', { class: 'muted small' }, '還沒有裝備，按上面的按鈕加入。');
+  const arrangeBtn = h('button', { class: 'btn btn-small', on: { click: () => autoArrange(store) } }, '自動排列');
   let rows = new Map<number, HTMLButtonElement>();
 
   function renderList(plan: Plan) {
@@ -83,6 +85,7 @@ export function createGearPanel(store: Store): HTMLElement {
     );
     empty.hidden = plan.items.length > 0;
     clearBtn.disabled = plan.items.length === 0;
+    arrangeBtn.disabled = plan.items.length === 0;
     syncLimit();
     markSelected();
   }
@@ -153,7 +156,12 @@ export function createGearPanel(store: Store): HTMLElement {
     h(
       'section',
       { class: 'panel-section', attrs: { 'aria-labelledby': 'items-heading' } },
-      h('h2', { class: 'section-title', attrs: { id: 'items-heading' } }, '已放置'),
+      h(
+        'div',
+        { class: 'section-head' },
+        h('h2', { class: 'section-title', attrs: { id: 'items-heading' } }, '已放置'),
+        arrangeBtn,
+      ),
       empty,
       list,
     ),

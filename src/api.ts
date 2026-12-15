@@ -11,7 +11,7 @@
  *   - An item's own length `l` runs along its local X axis, width `w` along local Z.
  *   - `rot` turns an item about Y, counter-clockwise when seen from above.
  */
-import type { CampData, SurfaceType } from './shared/types';
+import type { Camp, CampData, Dim, SurfaceType, Zone } from './shared/types';
 
 export type { Camp, CampData, Dim, SurfaceType, Zone, ZoneKind } from './shared/types';
 
@@ -173,6 +173,69 @@ export interface CheckApi {
 }
 
 // ---------------------------------------------------------------------------------------------
+// Auto-arrange and reverse lookup ("查帳": which pitches fit my gear?)
+// ---------------------------------------------------------------------------------------------
+
+export interface Placement {
+  /** Item id in the plan the arrangement was computed for. */
+  id: number;
+  x: number;
+  z: number;
+  rot: number;
+}
+
+/**
+ * 'full'  every item is inside the pitch, nothing overlaps, and every tent's guy-line margin is inside too
+ * 'body'  as above, except at least one tent's guy-line margin crosses the pitch boundary
+ * Like checkPlan, neither level looks at guy lines crossing each other between tents.
+ */
+export type FitLevel = 'full' | 'body';
+
+/**
+ * A concrete way to place every item of a plan on a pitch. An arrangement is only ever returned when
+ * checkPlan() on the resulting plan reports no errors — "it fits" is never a guess.
+ * `placements` follow the order of the items they were computed for. Treat arrangements as read-only:
+ * matches for pitches of the same size share one object.
+ */
+export interface Arrangement {
+  placements: Placement[];
+  fit: FitLevel;
+}
+
+/** One published footprint of one campsite zone that the user's gear fits on. */
+export interface ZoneMatch {
+  camp: Camp;
+  zone: Zone;
+  dim: Dim;
+  /** The pitch to plan on if the user picks this match (same as picking the size in the 營位 tab). */
+  site: Site;
+  arrangement: Arrangement;
+  /** Zone is under a rain shelter whose clear height isn't published: fit is unconfirmed for height. */
+  roofUnknown: boolean;
+}
+
+/** Implemented by src/core/arrange.ts and src/core/lookup.ts */
+export interface LookupApi {
+  /**
+   * Looks for a placement of all `items` on `site`. Prefers a 'full' arrangement, falls back to 'body'.
+   * Returns null when the search finds none — which means "no arrangement found", not proof that none exists.
+   */
+  findArrangement(items: readonly Item[], site: Site, ropeMargin: number): Arrangement | null;
+  /**
+   * The Site that picking `dim` of `zone` produces. Only faithful for footprints the site model can
+   * hold as published (see isPlannableDim in src/core/lookup.ts); others come out clamped, so neither
+   * the lookup nor the 營位 tab offers them.
+   */
+  siteFromZone(camp: Camp, zone: Zone, dim: Dim): Site;
+  /**
+   * Every pitch footprint in the database that the items fit on, in database order. Skips footprints
+   * whose size or clear height the site model can't hold exactly, and labelled areas that are not a
+   * place to pitch (a cooking area, parking …).
+   */
+  findFittingZones(camps: readonly Camp[], items: readonly Item[], ropeMargin: number): ZoneMatch[];
+}
+
+// ---------------------------------------------------------------------------------------------
 // Store
 // ---------------------------------------------------------------------------------------------
 
@@ -210,6 +273,14 @@ export interface Store {
   select(id: number | null): void;
   /** Removes all items; keeps the pitch. */
   clearItems(): void;
+
+  /**
+   * Runs several changes as one: listeners are notified once after `fn` returns ('all' if the plan
+   * changed, 'selection' if only the selection did, nothing if nothing did) and the whole batch is a
+   * single undo step. Used when applying a looked-up pitch together with an arrangement.
+   * If `fn` throws, nothing is changed.
+   */
+  transact(fn: () => void): void;
 
   undo(): void;
   redo(): void;

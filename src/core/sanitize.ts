@@ -70,6 +70,16 @@ export function applyPatch<T extends Omit<Item, 'id'>>(item: T, clean: ItemPatch
   return next;
 }
 
+const within = (v: number, [lo, hi]: readonly [number, number]) => v >= lo && v <= hi;
+
+/**
+ * The site model can hold this pitch size (and clear height, if given) as it is: sanitizeSite would
+ * keep the numbers unchanged rather than clamp them. False for anything non-finite.
+ */
+export function siteHolds(l: number, w: number, roofH?: number): boolean {
+  return within(l, SITE_SIZE) && within(w, SITE_SIZE) && (roofH === undefined || within(roofH, ROOF_HEIGHT));
+}
+
 /**
  * A clean copy of `site`; unusable sizes fall back to `fallback`. A non-finite roofH means no known
  * height. `roofed` is kept as `true` when the pitch is sheltered — stated as `roofed: true` or implied

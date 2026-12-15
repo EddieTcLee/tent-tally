@@ -8,24 +8,33 @@ export interface Tab {
   id: string;
   label: string;
   panel: HTMLElement;
+  /**
+   * Called when the panel comes on screen or leaves it, for panels that only work while visible:
+   * on tab switches, when the phone sheet opens or closes, and when the layout changes between the
+   * phone sheet and the desktop sidebar (which is always open).
+   */
+  onToggle?(shown: boolean): void;
+}
+
+export interface Sidebar {
+  el: HTMLElement;
+  /** Switches to a tab and opens the sheet. */
+  show(id: string): void;
+  /** On phones, closes the sheet so the 3D view gets the whole screen; nothing on desktop. */
+  revealStage(): void;
 }
 
 const SWIPE_PX = 24;
 const desktop = matchMedia('(min-width: 900px)');
 
-export function createSidebar(tabs: readonly Tab[]): HTMLElement {
+export function createSidebar(tabs: readonly Tab[]): Sidebar {
   const tabButtons = tabs.map((tab) =>
     h(
       'button',
       {
         class: 'tab',
         attrs: { role: 'tab', id: `tab-${tab.id}`, 'aria-controls': `panel-${tab.id}` },
-        on: {
-          click: () => {
-            select(tab.id);
-            setOpen(true);
-          },
-        },
+        on: { click: () => show(tab.id) },
       },
       tab.label,
     ),
@@ -33,20 +42,43 @@ export function createSidebar(tabs: readonly Tab[]): HTMLElement {
   const panels = tabs.map((tab) =>
     h(
       'div',
-      { class: 'tabpanel', attrs: { role: 'tabpanel', id: `panel-${tab.id}`, 'aria-labelledby': `tab-${tab.id}` } },
+      // Hidden until select(), which then reports the first tab as shown.
+      { class: 'tabpanel', attrs: { role: 'tabpanel', id: `panel-${tab.id}`, 'aria-labelledby': `tab-${tab.id}`, hidden: true } },
       tab.panel,
     ),
   );
 
   function select(id: string, focus = false) {
+    let switched = false;
     tabs.forEach((tab, i) => {
       const active = tab.id === id;
+      const changed = panels[i].hidden === active;
       tabButtons[i].setAttribute('aria-selected', String(active));
       tabButtons[i].tabIndex = active ? 0 : -1;
       panels[i].hidden = !active;
       if (active && focus) tabButtons[i].focus();
+      switched ||= changed;
     });
-    body.scrollTop = 0;
+    if (switched) body.scrollTop = scrollTop = 0;
+    syncVisibility();
+  }
+
+  /** What each panel last reported through onToggle. */
+  const onScreen = tabs.map(() => false);
+  function syncVisibility() {
+    const open = desktop.matches || sheet.classList.contains('is-open');
+    tabs.forEach((tab, i) => {
+      const visible = open && !panels[i].hidden;
+      if (visible === onScreen[i]) return;
+      onScreen[i] = visible;
+      tab.onToggle?.(visible);
+    });
+  }
+  desktop.addEventListener('change', () => syncVisibility());
+
+  function show(id: string) {
+    select(id);
+    setOpen(true);
   }
 
   const tablist = h('div', { class: 'tablist', attrs: { role: 'tablist', 'aria-label': '面板' } }, ...tabButtons);
@@ -78,9 +110,15 @@ export function createSidebar(tabs: readonly Tab[]): HTMLElement {
   const body = h('div', { class: 'sheet-body', attrs: { id: 'sheet-body' } }, ...panels);
   const sheet = h('aside', { class: 'sheet', attrs: { 'aria-label': '設定面板' } }, head, body);
 
+  // A closed sheet hides its body, which loses the scroll position; keep it for reopening.
+  let scrollTop = 0;
   function setOpen(open: boolean) {
+    const wasOpen = sheet.classList.contains('is-open');
+    if (wasOpen && !open) scrollTop = body.scrollTop;
     sheet.classList.toggle('is-open', open);
     toggle.setAttribute('aria-expanded', String(open));
+    if (open && !wasOpen) body.scrollTop = scrollTop;
+    syncVisibility();
   }
 
   let startY: number | null = null;
@@ -109,7 +147,12 @@ export function createSidebar(tabs: readonly Tab[]): HTMLElement {
     true,
   );
 
-  select(tabs[0].id);
-  setOpen(true);
-  return sheet;
+  show(tabs[0].id);
+  return {
+    el: sheet,
+    show,
+    revealStage: () => {
+      if (!desktop.matches) setOpen(false);
+    },
+  };
 }

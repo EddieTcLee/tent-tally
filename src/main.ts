@@ -6,6 +6,7 @@ import { createStore } from './core/store';
 import { createStage } from './scene/stage';
 import { h } from './ui/dom';
 import { createGearPanel } from './ui/gearPanel';
+import { createLookupPanel } from './ui/lookupPanel';
 import { installKeyboard } from './ui/keyboard';
 import { createSelectionBar } from './ui/selectionBar';
 import { createSidebar } from './ui/sidebar';
@@ -65,14 +66,16 @@ function main(): void {
     h('div', { class: 'overlay' }, createStatusCard(store), createSelectionBar(store)),
   );
   const topbarSlot = h('header', { class: 'topbar' });
-  root.replaceChildren(
-    topbarSlot,
-    viewport,
-    createSidebar([
-      { id: 'site', label: '營位', panel: createSitePanel(store) },
-      { id: 'gear', label: '裝備', panel: createGearPanel(store) },
-    ]),
-  );
+  const lookup = createLookupPanel(store, {
+    showGear: () => sidebar.show('gear'),
+    revealStage: () => sidebar.revealStage(),
+  });
+  const sidebar = createSidebar([
+    { id: 'site', label: '營位', panel: createSitePanel(store) },
+    { id: 'gear', label: '裝備', panel: createGearPanel(store) },
+    { id: 'lookup', label: '查帳', panel: lookup.el, onToggle: lookup.setShown },
+  ]);
+  root.replaceChildren(topbarSlot, viewport, sidebar.el);
 
   let stage: Stage | null = null;
   try {
