@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15",
+ "updatedAt": "2026-12-20",
  "sources": [
   {
    "id": "easycamp",
@@ -9895,7 +9895,7 @@
   {
    "id": "easycamp-2517",
    "source": "easycamp",
-   "name": "新竹尖石 溪遊記(雨棚CD/草皮)",
+   "name": "新竹尖石 溪遊記露營區",
    "city": "新竹縣",
    "district": "尖石鄉",
    "altitude": "(中海拔)501-800m",
@@ -9962,36 +9962,6 @@
       }
      ],
      "count": 5,
-     "unit": "帳"
-    },
-    {
-     "id": "8891",
-     "name": "輕露營三角屋",
-     "surface": "共用衛浴",
-     "surfaceType": "other",
-     "roofed": false,
-     "kind": "furnished",
-     "sizeRaw": "寢具自備",
-     "dims": [],
-     "count": 4,
-     "unit": "間"
-    },
-    {
-     "id": "6286",
-     "name": "雨棚B區",
-     "surface": "雨棚碎石",
-     "surfaceType": "gravel",
-     "roofed": true,
-     "kind": "pitch",
-     "sizeRaw": "5M*6M(高3M)",
-     "dims": [
-      {
-       "w": 5,
-       "l": 6,
-       "h": 3
-      }
-     ],
-     "count": 4,
      "unit": "帳"
     },
     {
@@ -13382,6 +13352,30 @@
      "unit": "區"
     },
     {
+     "id": "7881",
+     "name": "A3免搭帳冥想區(3人)",
+     "surface": "固定式帳篷",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "無衛浴，需自備寢具",
+     "dims": [],
+     "count": 4,
+     "unit": "帳"
+    },
+    {
+     "id": "7880",
+     "name": "A4免搭帳冥想區(2人)",
+     "surface": "固定式帳篷",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "請參閱商品說明",
+     "dims": [],
+     "count": 4,
+     "unit": "帳"
+    },
+    {
      "id": "8048",
      "name": "A5區",
      "surface": "草皮混碎石",
@@ -13431,6 +13425,18 @@
      ],
      "count": 3,
      "unit": "帳"
+    },
+    {
+     "id": "7877",
+     "name": "B區樹屋(4人)",
+     "surface": "固定式帳篷",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "無衛浴，需自備寢具",
+     "dims": [],
+     "count": 1,
+     "unit": "間"
     },
     {
      "id": "8428",
@@ -13505,6 +13511,74 @@
      "unit": "帳"
     },
     {
+     "id": "7873",
+     "name": "D區",
+     "surface": "草皮混碎石",
+     "surfaceType": "mixed",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "6Mx7.5M",
+     "dims": [
+      {
+       "w": 6,
+       "l": 7.5
+      }
+     ],
+     "count": 11,
+     "unit": "帳"
+    },
+    {
+     "id": "7871",
+     "name": "E2區",
+     "surface": "草皮混碎石",
+     "surfaceType": "mixed",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "6Mx8M",
+     "dims": [
+      {
+       "w": 6,
+       "l": 8
+      }
+     ],
+     "count": 7,
+     "unit": "帳"
+    },
+    {
+     "id": "7870",
+     "name": "E3區",
+     "surface": "草皮混碎石",
+     "surfaceType": "mixed",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "7M*8M",
+     "dims": [
+      {
+       "w": 7,
+       "l": 8
+      }
+     ],
+     "count": 2,
+     "unit": "帳"
+    },
+    {
+     "id": "8430",
+     "name": "E特區",
+     "surface": "草皮混碎石",
+     "surfaceType": "mixed",
+     "roofed": false,
+     "kind": "pitch",
+     "sizeRaw": "6M*12M",
+     "dims": [
+      {
+       "w": 6,
+       "l": 12
+      }
+     ],
+     "count": 3,
+     "unit": "帳"
+    },
+    {
      "id": "7869",
      "name": "F2包區(2帳)",
      "surface": "草皮混碎石",
@@ -13573,6 +13647,18 @@
        "l": 18
       }
      ],
+     "count": 1,
+     "unit": "帳"
+    },
+    {
+     "id": "8050",
+     "name": "VIP免搭帳(6人)",
+     "surface": "固定式帳篷",
+     "surfaceType": "other",
+     "roofed": false,
+     "kind": "furnished",
+     "sizeRaw": "有衛浴，附床寢具",
+     "dims": [],
      "count": 1,
      "unit": "帳"
     }
